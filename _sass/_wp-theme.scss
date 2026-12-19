@@ -10,6 +10,7 @@ $card-bg:       #fff !default;
 $heading-color: $wp-blue !default;
 $rule-color:    $wp-mist !default;
 $author-color:  $wp-charcoal !default;
+$topbar-color:  $wp-charcoal !default;
 
 /* ---------- Masthead: blue band like WordPress ---------- */
 .masthead {
@@ -101,3 +102,21 @@ $author-color:  $wp-charcoal !default;
 
 /* Headshot in the sidebar */
 .author__avatar img { border: 3px solid $band-color; padding: 0; }
+
+/* ---------- Top bar (home page only) ---------- */
+.site-topbar { display: none; }
+.home .site-topbar {
+  display: block;
+  background: $topbar-color;
+  color: rgba(#fff, .85);
+  font-size: $type-size-7;
+  line-height: 1;
+}
+.site-topbar__inner {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: .55em 1em;
+  text-align: right;
+  a { color: #fff; font-weight: 700; text-decoration: none; &:hover { text-decoration: underline; } }
+}
+.site-topbar__sep { margin: 0 .5em; opacity: .6; }
