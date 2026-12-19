@@ -1,0 +1,28 @@
+---
+# An index.html (not Markdown) because jekyll-paginate, the pagination plugin
+# GitHub Pages allows, only paginates index.html files. It serves /blog/, and
+# paginate_path in _config.yml adds /blog/page2/, /blog/page3/, ...
+title: "Blogger"
+layout: single
+author_profile: true
+excerpt: "blog·ger: (noun) a person who writes posts for a blog."
+header:
+  teaser: "/assets/images/2015/01/blogger.jpg"
+  overlay_image: "/assets/images/2015/01/blogger.jpg"
+  overlay_filter: 0.5
+---
+
+{% assign locale = site.locale %}
+<h2 id="all-posts">All posts{% if paginator.page > 1 %} <small>(page {{ paginator.page }} of {{ paginator.total_pages }})</small>{% endif %}</h2>
+
+<div class="entries-list">
+  {% for post in paginator.posts %}
+    {% include archive-single.html type="list" %}
+  {% endfor %}
+</div>
+
+{% include paginator.html locale=locale %}
+
+<hr>
+
+<p><small>Feature Image: <a href="https://www.flickr.com/photos/anthonyalbright/4702430612">Remington Portable Typewriter by Anthony Albright, on Flickr</a>, used under Creative Commons.</small></p>
