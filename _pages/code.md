@@ -8,7 +8,7 @@ header:
   overlay_filter: 0.5
 ---
 
-I [code](https://coderbits.com/developerinfra?rel=author "Mark A. Wilson on coderbits") both for a living and for fun! You can find some of my work online.
+I [code](https://github.com/DeveloperInfra "Mark A. Wilson on GitHub") both for a living and for fun! You can find some of my work online.
 
 ---
 
