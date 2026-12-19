@@ -5,7 +5,6 @@ minimal_mistakes_skin: "default" # air, aqua, contrast, dark, dirt, neon, mint, 
 locale: "en-US"
 title: "Mark A. Wilson"
 title_separator: "-"
-subtitle: "Blogger · Coder · Organizer · Speaker"
 name: "Mark A. Wilson"
 description: "Mark A. Wilson — developer, community organizer and speaker in Charlotte, NC."
 # Change to your GitHub Pages address (or custom domain) before deploying.
