@@ -6,23 +6,24 @@ search: false
 
 @charset "utf-8";
 
-/* Colors and type carried over from the WordPress site */
-$wp-blue:      #1375a4;
-$wp-sky:       #27a8e0;
-$wp-charcoal:  #403f3f;
-$wp-mist:      #f1f0f0;
+/* Deep teal accent, Inter for text, Space Grotesk for headings */
+$accent:        #0f766e;
+$accent-hover:  #0b5c56;
+$heading-ink:   #1f2328;
 
-$global-font-family: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-$header-font-family: $global-font-family;
+$global-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$header-font-family: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 $sans-serif-narrow: $global-font-family;
-$primary-color: $wp-blue;
-$link-color: $wp-blue;
-$link-color-hover: darken($wp-blue, 12%);
-$link-color-visited: darken($wp-blue, 8%);
-$masthead-link-color: #fff;
-$masthead-link-color-hover: #fff;
-$footer-background-color: $wp-charcoal;
+$text-color: #2b2f33;
+$muted-text-color: #646b73;
+$primary-color: $accent;
+$link-color: $accent;
+$link-color-hover: $accent-hover;
+$link-color-visited: #136b64;
+$masthead-link-color: $heading-ink;
+$masthead-link-color-hover: $accent;
+$footer-background-color: #1f2328;
 
 @import "minimal-mistakes/skins/default";
 @import "minimal-mistakes";
-@import "wp-theme";
+@import "site-theme";

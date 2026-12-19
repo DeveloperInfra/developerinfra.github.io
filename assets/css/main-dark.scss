@@ -5,46 +5,43 @@ search: false
 
 @charset "utf-8";
 
-$wp-blue:      #1375a4;
-$wp-sky:       #27a8e0;
-$wp-charcoal:  #403f3f;
-
-/* Dark palette that keeps the WordPress blues */
-$background-color: #1c2026;
-$text-color: #e4e6ea;
-$primary-color: #4cb8e8;
-$border-color: #353b45;
-$code-background-color: #15181d;
-$code-background-color-dark: #111418;
-$form-background-color: #15181d;
-$footer-background-color: #121519;
-$link-color: #6cc5ef;
-$link-color-hover: #a3dbf5;
-$link-color-visited: #8fb8d9;
-$masthead-link-color: #fff;
-$masthead-link-color-hover: #fff;
-$navicon-link-color-hover: #121519;
-$muted-text-color: #a3a9b3;
-
-$global-font-family: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-$header-font-family: $global-font-family;
-$sans-serif-narrow: $global-font-family;
-
-$band-color:    #0f5d84;
-$card-bg:       #252a32;
-$heading-color: #6cc5ef;
-$rule-color:    #353b45;
-$author-color:  $text-color;
-$topbar-color:  #121519;
+/* Dark palette: neutral charcoal with a brighter teal accent */
+$accent:        #2dd4bf;
+$accent-hover:  #5eead4;
+$on-accent:     #062b27;
+$heading-ink:   #eceff2;
+$header-bg:     #16191d;
+$header-border: #2a3037;
+$card-bg:       #1f242a;
+$rule-color:    #2a3037;
+$topbar-bg:     #111418;
 $dark-mode:     true;
+
+$background-color: #16191d;
+$text-color: #dde1e5;
+$primary-color: $accent;
+$border-color: #2a3037;
+$code-background-color: #111418;
+$code-background-color-dark: #0d1013;
+$form-background-color: #111418;
+$footer-background-color: #0f1215;
+$link-color: $accent;
+$link-color-hover: $accent-hover;
+$link-color-visited: #5fc9b9;
+$masthead-link-color: $heading-ink;
+$masthead-link-color-hover: $accent;
+$navicon-link-color-hover: $header-bg;
+$muted-text-color: #9aa3ad;
+
+$global-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$header-font-family: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$sans-serif-narrow: $global-font-family;
 
 @import "minimal-mistakes/skins/dark";
 @import "minimal-mistakes";
-@import "wp-theme";
+@import "site-theme";
 
 :root { color-scheme: dark; }
-.masthead { border-bottom-color: #121519; }
 .feature__wrapper .feature__item .archive__item { box-shadow: 0 1px 3px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.3); }
 .page__hero--overlay { background-color: #000; }
-.btn--primary { color: #0d1b24; }
 img { opacity: .94; }

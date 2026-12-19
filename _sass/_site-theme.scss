@@ -1,64 +1,102 @@
 /* Custom rules shared by the light (main.scss) and dark (main-dark.scss) stylesheets.
    Each entry file sets the color variables below before importing this. */
 
-$wp-blue:      #1375a4 !default;  // header band
-$wp-sky:       #27a8e0 !default;  // accent / buttons
-$wp-charcoal:  #403f3f !default;  // footer
-$wp-mist:      #f1f0f0 !default;  // light dividers
-$band-color:    $wp-blue !default;
-$card-bg:       #fff !default;
-$heading-color: $wp-blue !default;
-$rule-color:    $wp-mist !default;
-$author-color:  $wp-charcoal !default;
-$topbar-color:  $wp-charcoal !default;
-$dark-mode:     false !default;
+$accent:          #0f766e !default;  // deep teal: links, buttons, highlights
+$accent-hover:    #0b5c56 !default;
+$on-accent:       #fff !default;     // text on accent buttons
+$heading-ink:     #1f2328 !default;  // headings and the header's text
+$header-bg:       #fff !default;
+$header-border:   #e3e6ea !default;
+$card-bg:         #fff !default;
+$rule-color:      #e8ebee !default;
+$footer-ink:      rgba(#fff, .72) !default;
+$topbar-bg:       #f3f5f6 !default;
+$dark-mode:       false !default;
 
-/* ---------- Masthead: blue band like WordPress ---------- */
+/* ---------- Fonts (self-hosted, see assets/fonts/README.md) ---------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2-variations"),
+       url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-latin-wght-italic.woff2") format("woff2-variations"),
+       url("../fonts/inter-latin-wght-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-wght-normal.woff2") format("woff2-variations"),
+       url("../fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
+}
+
+/* ---------- Masthead: light bar with a hairline border ---------- */
 .masthead {
-  background: $band-color;
-  border-bottom: 4px solid $wp-charcoal;
+  background: $header-bg;
+  border-bottom: 1px solid $header-border;
 
-  .site-title { font-weight: 700; font-size: 1.35em; letter-spacing: .01em; }
+  .site-title {
+    color: $heading-ink;
+    font-family: $header-font-family;
+    font-weight: 700;
+    font-size: 1.35em;
+    letter-spacing: -.01em;
+  }
 }
 .greedy-nav {
-  background: $band-color;
+  background: $header-bg;
 
-  a { color: #fff; font-weight: 700; }
-  .visible-links a:before { background: $wp-sky; height: 3px; }
-  button { background-color: $band-color; }
-  .hidden-links { background: $wp-charcoal; border-color: $wp-charcoal;
-    a { color: #fff; } a:hover { background: $wp-blue; color: #fff; }
-    &:before, &:after { border-color: $wp-charcoal transparent; }
+  a { color: $heading-ink; font-weight: 500; }
+  a:hover { color: $accent; }
+  .visible-links a:before { background: $accent; height: 2px; }
+  button { background-color: $header-bg; }
+  .hidden-links {
+    background: $card-bg;
+    border-color: $header-border;
+    a { color: $heading-ink; }
+    a:hover { background: transparent; color: $accent; }
+    &:before { border-color: $header-border transparent; }
+    &:after { border-color: $card-bg transparent; }
   }
-  .navicon, .navicon:before, .navicon:after { background: #fff; }
+  .navicon, .navicon:before, .navicon:after { background: $heading-ink; }
   .greedy-nav__toggle:hover .navicon,
   .greedy-nav__toggle:hover .navicon:before,
-  .greedy-nav__toggle:hover .navicon:after { background: $wp-mist; }
+  .greedy-nav__toggle:hover .navicon:after { background: $accent; }
 }
-.search__toggle { color: #fff; &:hover { color: $wp-mist; } }
+.search__toggle { color: $heading-ink; &:hover { color: $accent; } }
 
 /* ---------- Page heroes ---------- */
 .page__hero--overlay {
-  .page__title { font-weight: 700; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
+  .page__title { font-weight: 700; letter-spacing: -.015em; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
   .page__lead  { font-size: 1.1em; max-width: 40em; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
 }
 
 /* ---------- Headings and links ---------- */
+h1, h2, h3, h4, h5, h6, .page__title, .archive__item-title { font-family: $header-font-family; letter-spacing: -.01em; }
 .page__content {
-  h2 { color: $heading-color; border-bottom: 1px solid $rule-color; font-weight: 700; }
-  h2 a { text-decoration: none; }
+  h2 { color: $heading-ink; border-bottom: 1px solid $rule-color; font-weight: 700; }
+  h2 a { color: inherit; text-decoration: none; &:hover { color: $accent; } }
   a { text-underline-offset: 2px; }
 }
 .page__title, .archive__item-title { font-weight: 700; }
 .archive__item-title a { text-decoration: none; }
 
-/* ---------- Buttons ---------- */
+/* ---------- Buttons: sentence case, softly rounded ---------- */
 .btn--primary {
-  background-color: $wp-sky;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .04em;
-  &:hover { background-color: darken($wp-sky, 10%); }
+  background-color: $accent;
+  color: $on-accent;
+  font-weight: 600;
+  border-radius: 8px;
+  &:hover, &:focus { background-color: $accent-hover; color: $on-accent; }
 }
 
 /* ---------- Home: section cards ---------- */
@@ -76,36 +114,38 @@ $dark-mode:     false !default;
     text-align: center;
     .archive__item {
       background: $card-bg;
-      border-radius: 6px;
-      box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 6px 18px rgba(0,0,0,.06);
+      border: 1px solid $rule-color;
+      border-radius: 12px;
+      box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 18px rgba(0,0,0,.05);
       overflow: hidden;
       transition: transform .2s ease, box-shadow .2s ease;
-      &:hover { transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,0,0,.1), 0 12px 28px rgba(0,0,0,.08); }
+      &:hover { transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,0,0,.08), 0 12px 28px rgba(0,0,0,.08); }
     }
     .archive__item-teaser { border-radius: 0; max-height: 200px; img { width: 100%; height: 200px; object-fit: cover; } }
     .archive__item-body { padding: 0 1.25em 1.5em; }
-    .archive__item-title { text-transform: uppercase; letter-spacing: .06em; margin-top: 1em; }
+    .archive__item-title { color: $heading-ink; margin-top: 1em; }
     .archive__item-excerpt { font-size: .9em; }
   }
 }
 
 /* ---------- Sidebar and footer ---------- */
-.author__name { color: $author-color; }
+.author__name { color: $heading-ink; font-family: $header-font-family; }
 .page__footer {
-  color: rgba(#fff, .75);
+  color: $footer-ink;
   a, .page__footer-follow a { color: #fff; }
   footer { margin-top: 2em; }
 }
 
 /* Headshot in the sidebar */
-.author__avatar img { border: 3px solid $band-color; padding: 0; }
+.author__avatar img { border: 3px solid $accent; padding: 0; }
 
 /* ---------- Top bar (home page only) ---------- */
 .site-topbar { display: none; }
 .home .site-topbar {
   display: block;
-  background: $topbar-color;
-  color: rgba(#fff, .85);
+  background: $topbar-bg;
+  border-bottom: 1px solid $header-border;
+  color: $muted-text-color;
   font-size: $type-size-7;
   line-height: 1;
 }
@@ -114,7 +154,7 @@ $dark-mode:     false !default;
   margin: 0 auto;
   padding: .55em 1em;
   text-align: right;
-  a { color: #fff; font-weight: 700; text-decoration: none; &:hover { text-decoration: underline; } }
+  a { color: $accent; font-weight: 600; text-decoration: none; &:hover { text-decoration: underline; } }
 }
 .site-topbar__sep { margin: 0 .5em; opacity: .6; }
 
@@ -136,11 +176,11 @@ $theme-toggle-width: 2.5rem;
   border: 0;
   outline: none;
   background-color: transparent;
-  color: #fff;
+  color: $heading-ink;
   cursor: pointer;
   transition: color .2s, transform .2s;
-  &:hover { color: $wp-mist; transform: rotate(-15deg); }
-  &:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 4px; }
+  &:hover { color: $accent; transform: rotate(-15deg); }
+  &:focus-visible { outline: 2px solid $accent; outline-offset: 2px; border-radius: 4px; }
 }
 
 /* ---------- Home: photo banner with no text over it ---------- */
@@ -196,14 +236,18 @@ $theme-toggle-width: 2.5rem;
   margin-bottom: 2em;
   font-size: $type-size-6;
   p { font-size: inherit; }
+  .btn { font-size: .85em; }
 }
-.home-widget__title {
-  margin: 0 0 1em;
-  color: $text-color;
-  font-size: $type-size-6;
+/* Two classes so this wins over the generic .page__content h2 rule */
+.home-widget .home-widget__title {
+  margin: 0 0 .9em;
+  padding-bottom: .5em;
+  border-bottom: 2px solid $accent;
+  color: $heading-ink;
+  font-family: $header-font-family;
+  font-size: $type-size-4;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .08em;
+  letter-spacing: -.01em;
 }
 .home-posts {
   margin: 0 0 1.25em;
@@ -231,7 +275,7 @@ $theme-toggle-width: 2.5rem;
     justify-content: center;
     width: 2.5rem;
     height: 2.5rem;
-    color: $heading-color;
+    color: $accent;
     font-size: 1.5rem;
     border-radius: 6px;
     &:hover, &:focus-visible { transform: translateY(-2px); }
@@ -247,7 +291,7 @@ $theme-toggle-width: 2.5rem;
 }
 .page__footer-disclaimer {
   margin: 0 0 .25em;
-  color: rgba(#fff, .75);
+  color: $footer-ink;
   font-size: $type-size-6;
 }
 
@@ -266,7 +310,7 @@ $theme-toggle-width: 2.5rem;
   }
   .archive__item-body { padding: 0 1.25em 1.25em; }
   /* h2 for a correct outline under the page title; no h2 rule or extra spacing */
-  .archive__item-title { color: $text-color; font-size: $type-size-5; margin: 1em 0 .5em; padding: 0; border: 0; a { color: inherit; text-decoration: none; } }
+  .archive__item-title { color: $heading-ink; font-size: $type-size-5; margin: 1em 0 .5em; padding: 0; border: 0; a { color: inherit; text-decoration: none; } }
   .archive__item-excerpt { margin-bottom: 1em; }
   .archive__item-excerpt p { font-size: $type-size-6; line-height: 1.55; text-align: left; margin: 0; }
 }

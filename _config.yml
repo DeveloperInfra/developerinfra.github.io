@@ -11,6 +11,10 @@ description: "Mark A. Wilson — developer, community organizer and speaker in C
 url: "https://developerinfra.github.io"
 baseurl: ""
 repository: "DeveloperInfra/developerinfra.github.io"
+# Default link-preview image (pages with their own header photo use that instead).
+# Made from the headshot by tools/make_icons.py.
+og_image: "/assets/images/og-default.png"
+og_image_alt: "Mark A. Wilson, Senior Software Engineer, Charlotte, NC"
 search: true
 breadcrumbs: false
 words_per_minute: 200
