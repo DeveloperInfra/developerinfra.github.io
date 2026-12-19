@@ -16,7 +16,6 @@ Feature Image: [iPad on GitHub by Peter Hellberg, on Flickr](https://www.flickr.
 
 ## Projects
 
-- [Bitbucket](/code/bitbucket/)
 - [GitHub](/code/github/)
 
 ## Coder posts
