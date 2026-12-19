@@ -1,0 +1,15 @@
+{%- comment -%}
+  Replaces the theme's footer: social links live in the sidebar and the home
+  page's Connect section, so the footer keeps just the feed, the disclaimer
+  from the WordPress site, and the copyright. The year is the build year,
+  so it updates whenever the site is rebuilt.
+{%- endcomment -%}
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    <li><a href="{{ '/feed.xml' | relative_url }}" class="social-link" style="--brand: #FFA500;">{% include icons/rss.svg %} Feed</a></li>
+  </ul>
+</div>
+
+<p class="page__footer-disclaimer">The opinions expressed herein are my personal views and do not represent my employer’s.</p>
+
+<div class="page__footer-copyright">Copyright &copy; {{ site.footer.since }}–{{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>

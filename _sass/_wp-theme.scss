@@ -237,3 +237,16 @@ $theme-toggle-width: 2.5rem;
     &:hover, &:focus-visible { transform: translateY(-2px); }
   }
 }
+
+/* ---------- Footer: feed, disclaimer, copyright ---------- */
+.page__footer-follow .social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  .social-icon { color: #FFA500; }
+}
+.page__footer-disclaimer {
+  margin: 0 0 .25em;
+  color: rgba(#fff, .75);
+  font-size: $type-size-6;
+}

@@ -24,16 +24,7 @@ author:
   # Social links live in _data/social.yml (sidebar and home page Connect section)
 
 footer:
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/DeveloperInfra"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/DeveloperInfra"
-    - label: "YouTube"
-      icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/@DeveloperInfra"
+  since: "2009" # first year of the copyright notice
 
 # Reading files
 include:
