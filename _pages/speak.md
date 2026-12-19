@@ -13,6 +13,9 @@ header:
 
 Please click the session title link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
 
+<p class="section-posts-link">Looking for Speaker posts? See them on the <a href="/categories/#speaker">Categories page</a>.</p>
+
+
 ## [Authentication in Angular](https://github.com/DeveloperInfra/Abstracts/tree/master/10-Authentication-in-Angular)
 
 “Most modern applications require security. However, single page applications (SPAs) introduce unique challenges when it comes to authentication. In general, traditional session-based authentication isn’t a good fit for stateless SPAs. A better approach is to use OAuth tokens provided by a security token service. In this talk, we are going to look at how to build Angular applications that use token-based authentication. Our security token service will be running IdentityServer, an OpenID Connect provider and OAuth 2.0 server framework for ASP.NET.”
@@ -98,10 +101,7 @@ Member Mark Wilson will introduce you to the Shields UP! Information source at G
 
 ---
 
-Feature Image: [Carolina Code Camp 2009 Schedule by Pixel8 Images](http://codecamp.developersguild.org/), used under Creative Commons.
-
-## Projects
-
 {% include project-cards.html section="speak" %}
 
-<p class="section-posts-link">Looking for Speaker posts? See them on the <a href="/categories/#speaker">Categories page</a>.</p>
+Feature Image: [Carolina Code Camp 2009 Schedule by Pixel8 Images](http://codecamp.developersguild.org/), used under Creative Commons.
+{: .page__credit}

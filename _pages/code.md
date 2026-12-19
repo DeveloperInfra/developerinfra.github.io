@@ -10,12 +10,9 @@ header:
 
 I [code](https://github.com/DeveloperInfra "Mark A. Wilson on GitHub") both for a living and for fun! You can find some of my work online.
 
----
-
-Feature Image: [iPad on GitHub by Peter Hellberg, on Flickr](https://www.flickr.com/photos/peterhellberg/4572432410), used under Creative Commons.
-
-## Projects
+<p class="section-posts-link">Looking for Coder posts? See them on the <a href="/categories/#coder">Categories page</a>.</p>
 
 {% include project-cards.html section="code" %}
 
-<p class="section-posts-link">Looking for Coder posts? See them on the <a href="/categories/#coder">Categories page</a>.</p>
+Feature Image: [iPad on GitHub by Peter Hellberg, on Flickr](https://www.flickr.com/photos/peterhellberg/4572432410), used under Creative Commons.
+{: .page__credit}

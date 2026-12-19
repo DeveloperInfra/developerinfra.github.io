@@ -10,12 +10,9 @@ header:
 
 I value the Charlotte, NC, developer community. I help organize conferences, events, and user group meetups to give back to it for all it has given me.
 
----
-
-Feature Image: [Enterprise Developers Guild Meeting by Mark Wilson](http://developersguild.org/), used under Creative Commons.
-
-## Projects
+<p class="section-posts-link">Looking for Organizer posts? See them on the <a href="/categories/#organizer">Categories page</a>.</p>
 
 {% include project-cards.html section="organize" %}
 
-<p class="section-posts-link">Looking for Organizer posts? See them on the <a href="/categories/#organizer">Categories page</a>.</p>
+Feature Image: [Enterprise Developers Guild Meeting by Mark Wilson](http://developersguild.org/), used under Creative Commons.
+{: .page__credit}

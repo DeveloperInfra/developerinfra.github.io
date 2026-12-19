@@ -17,7 +17,7 @@
       </a>
       {%- endif -%}
       <div class="archive__item-body">
-        <h3 class="archive__item-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+        <h2 class="archive__item-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
         <div class="archive__item-excerpt"><p>{{ project.excerpt | strip_html | strip | truncatewords: 30, "…" }}</p></div>
         <p><a href="{{ project.url | relative_url }}" class="btn btn--primary">Read more<span class="visually-hidden"> about {{ project.title }}</span></a></p>
       </div>
