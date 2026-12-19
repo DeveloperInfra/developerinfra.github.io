@@ -120,3 +120,28 @@ $topbar-color:  $wp-charcoal !default;
   a { color: #fff; font-weight: 700; text-decoration: none; &:hover { text-decoration: underline; } }
 }
 .site-topbar__sep { margin: 0 .5em; opacity: .6; }
+
+/* ---------- Light/dark switch (end of the header) ---------- */
+/* The theme's menu-collapsing script measures the search button but not this
+   one, so the search button reserves the switch's width as margin and the
+   switch slides back into that space. */
+$theme-toggle-width: 2.5rem;
+.greedy-nav .search__toggle { margin-right: $theme-toggle-width; }
+.theme__toggle {
+  -ms-flex-item-align: center;
+  align-self: center;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  width: $theme-toggle-width;
+  height: $nav-toggle-height;
+  margin-left: -$theme-toggle-width;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: color .2s, transform .2s;
+  &:hover { color: $wp-mist; transform: rotate(-15deg); }
+  &:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 4px; }
+}

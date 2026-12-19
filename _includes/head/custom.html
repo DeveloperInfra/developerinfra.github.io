@@ -3,8 +3,46 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
 
-<!-- Dark theme: applied automatically when the visitor's system is set to dark mode -->
+<!-- Dark theme: follows the visitor's system setting unless they pick one with the switch -->
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1375a4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f5d84" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="{{ '/assets/css/main-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+<link id="dark-theme" rel="stylesheet" href="{{ '/assets/css/main-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+<script>
+  /* Runs in <head> so a saved choice applies before the page paints. */
+  (function () {
+    var KEY = "theme", AUTO = "(prefers-color-scheme: dark)";
+    var link = document.getElementById("dark-theme");
+    var system = window.matchMedia(AUTO);
+
+    function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    function isDark() { var s = saved(); return s ? s === "dark" : system.matches; }
+
+    function apply() {
+      var s = saved();
+      link.media = s === "dark" ? "all" : s === "light" ? "not all" : AUTO;
+      document.documentElement.style.colorScheme = isDark() ? "dark" : "light";
+      var btn = document.querySelector(".theme__toggle");
+      if (!btn) return;
+      var label = isDark() ? "Switch to light mode" : "Switch to dark mode";
+      btn.setAttribute("aria-label", label);
+      btn.title = label;
+      btn.querySelector("i").className = isDark() ? "fas fa-sun" : "fas fa-moon";
+    }
+
+    apply();
+    document.addEventListener("DOMContentLoaded", function () {
+      apply();
+      document.querySelector(".theme__toggle").addEventListener("click", function () {
+        var next = isDark() ? "light" : "dark";
+        /* Picking what the system already shows means "follow the system" again. */
+        try {
+          if ((next === "dark") === system.matches) localStorage.removeItem(KEY);
+          else localStorage.setItem(KEY, next);
+        } catch (e) {}
+        apply();
+      });
+    });
+    system.addEventListener("change", apply);
+  })();
+</script>
