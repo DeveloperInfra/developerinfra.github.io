@@ -8,10 +8,9 @@ header:
   overlay_filter: 0.5
 ---
 
-## Blogger posts
+## All posts
 
-{% assign entries = site.categories["Blogger"] %}
-{% for post in entries %}{% include archive-single.html type="list" %}{% endfor %}
+{% for post in site.posts %}{% include archive-single.html type="list" %}{% endfor %}
 
 ---
 
