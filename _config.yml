@@ -19,7 +19,7 @@ words_per_minute: 200
 # Site author (sidebar profile)
 author:
   name: "Mark A. Wilson"
-  avatar: # e.g. "/assets/images/avatar.jpg"
+  avatar: "/assets/images/avatar.jpg"
   bio: "I blog, code, organize and speak for the Charlotte, NC, developer community."
   location: "Charlotte, NC"
   links:

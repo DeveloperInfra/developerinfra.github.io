@@ -98,3 +98,6 @@ $author-color:  $wp-charcoal !default;
   a, .page__footer-follow a { color: #fff; }
   footer { margin-top: 2em; }
 }
+
+/* Headshot in the sidebar */
+.author__avatar img { border: 3px solid $band-color; padding: 0; }
