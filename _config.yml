@@ -19,7 +19,8 @@ words_per_minute: 200
 author:
   name: "Mark A. Wilson"
   avatar: "/assets/images/avatar.jpg"
-  bio: "I blog, code, organize and speak for the Charlotte, NC, developer community."
+  # Shown in the sidebar and as the first paragraph of the home page's About section
+  bio: "Husband, dog fosterer, and Senior Software Engineer obsessed with delivering bold AI, .NET Core, & Angular/JS web solutions with an agile, consultative edge."
   location: "Charlotte, NC"
   # Social links live in _data/social.yml (sidebar and home page Connect section)
 
