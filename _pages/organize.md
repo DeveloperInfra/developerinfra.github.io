@@ -16,14 +16,6 @@ Feature Image: [Enterprise Developers Guild Meeting by Mark Wilson](http://devel
 
 ## Projects
 
-- [Blend Conference](/organize/blend-conference/)
-- [Carolina Code Camp](/organize/carolina-code-camp/)
-- [CodeStock](/organize/codestock/)
-- [Developer Community Newsletter](/organize/developer-community-newsletter/)
-- [Enterprise Developers Guild](/organize/enterprise-developers-guild/)
-- [Spark Conference](/organize/spark-conference/)
+{% include project-cards.html section="organize" %}
 
-## Organizer posts
-
-{% assign entries = site.categories["Organizer"] %}
-{% for post in entries %}{% include archive-single.html type="list" %}{% endfor %}
+<p class="section-posts-link">Looking for Organizer posts? See them on the <a href="/categories/#organizer">Categories page</a>.</p>

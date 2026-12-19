@@ -16,9 +16,6 @@ Feature Image: [iPad on GitHub by Peter Hellberg, on Flickr](https://www.flickr.
 
 ## Projects
 
-- [GitHub](/code/github/)
+{% include project-cards.html section="code" %}
 
-## Coder posts
-
-{% assign entries = site.categories["Coder"] %}
-{% for post in entries %}{% include archive-single.html type="list" %}{% endfor %}
+<p class="section-posts-link">Looking for Coder posts? See them on the <a href="/categories/#coder">Categories page</a>.</p>

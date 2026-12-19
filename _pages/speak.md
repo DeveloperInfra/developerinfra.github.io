@@ -99,11 +99,6 @@ Feature Image: [Carolina Code Camp 2009 Schedule by Pixel8 Images](http://codeca
 
 ## Projects
 
-- [Lanyrd](/speak/lanyrd/)
-- [Speaker Deck](/speak/speaker-deck/)
-- [SpeakerRate](/speak/speakerrate/)
+{% include project-cards.html section="speak" %}
 
-## Speaker posts
-
-{% assign entries = site.categories["Speaker"] %}
-{% for post in entries %}{% include archive-single.html type="list" %}{% endfor %}
+<p class="section-posts-link">Looking for Speaker posts? See them on the <a href="/categories/#speaker">Categories page</a>.</p>

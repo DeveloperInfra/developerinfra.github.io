@@ -1,8 +1,10 @@
 ---
 title: "Enterprise Developers Guild"
 permalink: "/organize/enterprise-developers-guild/"
-excerpt: "The Enterprise Developers Guild was an independently run, volunteer user group that held monthly meetings to discuss and share information on various Microsoft-centric technology topics. It provided a"
+excerpt: "The Enterprise Developers Guild was an independently run, volunteer user group that held monthly meetings to discuss and share information on various Microsoft-centric technology topics. It provided a valuable platform for individuals to receive technical education, connect with peers, and explore the latest Microsoft platforms, products, technologies, and resources."
+order: 1 # position among the parent page's project cards
 header:
+  show_overlay_excerpt: false # the body opens with the same text
   teaser: "/assets/images/2015/02/logo-400x400.png"
   overlay_image: "/assets/images/2015/02/logo-400x400.png"
   overlay_filter: 0.5

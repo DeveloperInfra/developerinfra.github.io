@@ -1,0 +1,27 @@
+{%- comment -%}
+  Project cards for a section page: every page under /{{ include.section }}/,
+  sorted by its `order:` front matter. Uses the home page's card styles.
+  Usage: {% include project-cards.html section="organize" %}
+{%- endcomment -%}
+{%- assign prefix = "/" | append: include.section | append: "/" -%}
+{%- assign projects = site.pages | where_exp: "p", "p.url contains prefix" | where_exp: "p", "p.url != prefix" | sort: "order" -%}
+{%- if projects.size > 0 -%}
+<div class="feature__wrapper project-cards">
+  {%- for project in projects -%}
+  <div class="feature__item">
+    <div class="archive__item">
+      {%- if project.header.teaser -%}
+      <a class="archive__item-teaser" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ project.header.teaser | relative_url }}" alt="">
+      </a>
+      {%- endif -%}
+      <div class="archive__item-body">
+        <h3 class="archive__item-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+        <div class="archive__item-excerpt"><p>{{ project.excerpt | strip_html | strip | truncatewords: 30, "…" }}</p></div>
+        <p><a href="{{ project.url | relative_url }}" class="btn btn--primary">Read more<span class="visually-hidden"> about {{ project.title }}</span></a></p>
+      </div>
+    </div>
+  </div>
+  {%- endfor -%}
+</div>
+{%- endif -%}

@@ -250,3 +250,33 @@ $theme-toggle-width: 2.5rem;
   color: rgba(#fff, .75);
   font-size: $type-size-6;
 }
+
+/* ---------- Section pages: project cards ---------- */
+/* Logos rather than photos: show the whole image on white instead of cropping */
+.project-cards {
+  .feature__item .archive__item-teaser {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    max-height: none;
+    padding: 1.25em;
+    background: #fff;
+    img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+  }
+  .archive__item-body { padding: 0 1.25em 1.25em; }
+  .archive__item-title { font-size: $type-size-5; margin-bottom: .5em; a { color: inherit; text-decoration: none; } }
+  .archive__item-excerpt { margin-bottom: 1em; }
+  .archive__item-excerpt p { font-size: $type-size-6; line-height: 1.55; text-align: left; margin: 0; }
+}
+/* Inside a page with the sidebar there's room for two cards per row */
+.page__content .project-cards {
+  @include breakpoint($large) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5em;
+    margin-bottom: 1.5em;
+    .feature__item { width: auto; margin: 0; }
+  }
+}
+.section-posts-link { color: $muted-text-color; font-size: $type-size-6; }

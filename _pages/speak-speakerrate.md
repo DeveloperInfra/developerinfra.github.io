@@ -2,7 +2,9 @@
 title: "SpeakerRate"
 permalink: "/speak/speakerrate/"
 excerpt: "SpeakerRate is a community site for event organizers, attendees, and speakers."
+order: 3 # position among the parent page's project cards
 header:
+  show_overlay_excerpt: false # the body opens with the same text
   teaser: "/assets/images/2015/04/speakerrate.png"
   overlay_image: "/assets/images/2015/04/speakerrate.png"
   overlay_filter: 0.5
