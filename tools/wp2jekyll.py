@@ -75,7 +75,14 @@ def clean_html(content):
     for img in soup.find_all("img"):
         cls = img.get("class") or []
         align = next((c[5:] for c in cls if c in ("alignleft", "alignright", "aligncenter")), None)
-        src = img.get("data-orig-file") or img.get("src", "")
+        # Prefer the file WordPress actually shows. data-orig-file is the
+        # full-size original, but it can be stale when an image was swapped
+        # in the editor (it pointed CodeStock's logo at the Guild's), so use
+        # it only when it names the same file as src.
+        src = img.get("src", "")
+        orig = img.get("data-orig-file") or ""
+        if orig and os.path.basename(orig.split("?")[0]) == os.path.basename(src.split("?")[0]):
+            src = orig
         m = UPLOAD_RE.search(src)
         if m:
             img["src"] = local_image(m.group(1))
