@@ -1,10 +1,11 @@
 {%- comment -%}
   Project cards for a section page: every page under /{{ include.section }}/,
-  sorted by its `order:` front matter. Uses the home page's card styles.
+  sorted by its `order:` front matter. Untitled pages
+  (redirect stubs from jekyll-redirect-from) are skipped. Uses the home page's card styles.
   Usage: {% include project-cards.html section="organize" %}
 {%- endcomment -%}
 {%- assign prefix = "/" | append: include.section | append: "/" -%}
-{%- assign projects = site.pages | where_exp: "p", "p.url contains prefix" | where_exp: "p", "p.url != prefix" | sort: "order" -%}
+{%- assign projects = site.pages | where_exp: "p", "p.url contains prefix" | where_exp: "p", "p.url != prefix" | where_exp: "p", "p.title" | sort: "order" -%}
 {%- if projects.size > 0 -%}
 <div class="feature__wrapper project-cards">
   {%- for project in projects -%}

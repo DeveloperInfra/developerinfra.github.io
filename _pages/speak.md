@@ -1,6 +1,9 @@
 ---
 title: "Speaker"
 permalink: "/speak/"
+redirect_from: # removed project pages (the services shut down)
+  - /speak/lanyrd/
+  - /speak/speakerrate/
 excerpt: "speak·er: (noun) a person who speaks at conferences and events."
 header:
   teaser: "/assets/images/2015/01/speaker.jpg"
