@@ -11,6 +11,7 @@ $heading-color: $wp-blue !default;
 $rule-color:    $wp-mist !default;
 $author-color:  $wp-charcoal !default;
 $topbar-color:  $wp-charcoal !default;
+$dark-mode:     false !default;
 
 /* ---------- Masthead: blue band like WordPress ---------- */
 .masthead {
@@ -87,9 +88,6 @@ $topbar-color:  $wp-charcoal !default;
     .archive__item-excerpt { font-size: .9em; }
   }
 }
-.home-recent {
-  h2 { color: $heading-color; font-weight: 700; border-bottom: 1px solid $rule-color; padding-bottom: .4em; }
-}
 
 /* ---------- Sidebar and footer ---------- */
 .author__name { color: $author-color; }
@@ -160,5 +158,82 @@ $theme-toggle-width: 2.5rem;
     clip: rect(0 0 0 0);
     white-space: nowrap;
     border: 0;
+  }
+}
+
+/* ---------- Social icons (shared by sidebar and Connect) ---------- */
+.social-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
+}
+.social-link {
+  transition: color .15s ease, transform .15s ease;
+  &:hover, &:focus-visible {
+    @if $dark-mode { color: var(--brand-dark, var(--brand)) !important; }
+    @else { color: var(--brand) !important; }
+  }
+}
+/* Sidebar: match the theme's fixed-width icon column */
+.author__urls .social-link {
+  .social-icon { width: 1.25em; margin-right: .3em; color: inherit; }
+}
+
+/* ---------- Home: Blogger / About / Connect ---------- */
+.home-widgets {
+  margin-top: 1em;
+  padding-top: 2em;
+  border-top: 1px solid $rule-color;
+  @include breakpoint($medium) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5em;
+  }
+}
+.home-widget {
+  margin-bottom: 2em;
+  font-size: $type-size-6;
+  p { font-size: inherit; }
+}
+.home-widget__title {
+  margin: 0 0 1em;
+  color: $text-color;
+  font-size: $type-size-6;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.home-posts {
+  margin: 0 0 1.25em;
+  padding: 0;
+  list-style: none;
+  li { margin: 0 0 1em; padding-bottom: 1em; border-bottom: 1px solid $rule-color; }
+  li:last-child { border-bottom: 0; }
+  a { display: block; font-weight: 700; line-height: 1.35; text-decoration: none; &:hover { text-decoration: underline; } }
+  time { display: block; margin-top: .25em; color: $muted-text-color; font-size: $type-size-7; }
+}
+.home-about__name a { font-weight: 700; text-decoration: none; }
+.connect-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 2.5rem);
+  gap: .6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  /* Phones: 2 rows of 6. Side-by-side columns: 3 rows of 4. */
+  @include breakpoint($medium) { grid-template-columns: repeat(4, 2.75rem); gap: .75rem; }
+  li { margin: 0; }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    color: $heading-color;
+    font-size: 1.5rem;
+    border-radius: 6px;
+    &:hover, &:focus-visible { transform: translateY(-2px); }
   }
 }

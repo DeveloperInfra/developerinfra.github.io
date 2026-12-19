@@ -1,0 +1,65 @@
+# Social links, in display order. Used by the home page's Connect section
+# and the sidebar (_includes/author-profile-custom-links.html).
+#   icon:  file in _includes/icons/ (Simple Icons, CC0; LinkedIn and about.me's
+#          card icon from Font Awesome Free, CC BY 4.0)
+#   color: brand color shown on hover (light mode)
+#   dark:  hover color in dark mode, for brands whose color is too dark to see there
+
+# Work
+- name: GitHub
+  url: https://github.com/DeveloperInfra
+  icon: github
+  color: "#181717"
+  dark: "#f0f0f0"
+- name: LinkedIn
+  url: https://www.linkedin.com/in/DeveloperInfra
+  icon: linkedin
+  color: "#0A66C2"
+- name: Speaker Deck
+  url: https://speakerdeck.com/developerinfra
+  icon: speakerdeck
+  color: "#009287"
+- name: YouTube
+  url: https://www.youtube.com/@DeveloperInfra
+  icon: youtube
+  color: "#FF0000"
+- name: jsFiddle
+  url: https://jsfiddle.net/u/DeveloperInfra/
+  icon: jsfiddle
+  color: "#0084FF"
+
+# Community
+- name: Meetup
+  url: https://www.meetup.com/members/21061911/
+  icon: meetup
+  color: "#ED1C40"
+
+# Social and other
+- name: X
+  url: https://x.com/DeveloperInfra
+  icon: x
+  color: "#000000"
+  dark: "#f0f0f0"
+- name: Facebook
+  url: https://www.facebook.com/DeveloperInfra
+  icon: facebook
+  color: "#0866FF"
+- name: Instagram
+  url: https://www.instagram.com/developerinfra/
+  icon: instagram
+  color: "#FF0069"
+- name: about.me
+  url: https://about.me/developerinfra
+  icon: aboutme
+  color: "#333333"
+  dark: "#f0f0f0"
+- name: Dropbox
+  url: https://www.dropbox.com/sh/et51870oza4d3a4/AAAltqELLBy8QaiZec7k_Khda?dl=0
+  icon: dropbox
+  color: "#0061FF"
+
+# Feed
+- name: RSS
+  url: /feed.xml
+  icon: rss
+  color: "#FFA500"

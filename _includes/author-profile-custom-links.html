@@ -1,0 +1,13 @@
+{%- comment -%}
+  Sidebar social links, from _data/social.yml (same list and order as the
+  home page's Connect section). The theme includes this inside its link list.
+{%- endcomment -%}
+{%- for link in site.data.social -%}
+  {%- unless link.icon == "rss" -%}
+  <li>
+    <a href="{{ link.url | relative_url }}" class="social-link" style="--brand: {{ link.color }};{% if link.dark %} --brand-dark: {{ link.dark }};{% endif %}" rel="nofollow noopener noreferrer me" itemprop="sameAs">
+      {% include icons/{{ link.icon }}.svg %}<span class="label">{{ link.name }}</span>
+    </a>
+  </li>
+  {%- endunless -%}
+{%- endfor -%}

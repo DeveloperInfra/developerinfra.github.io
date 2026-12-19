@@ -34,12 +34,37 @@ feature_row:
 
 {% include feature_row %}
 
-<div class="home-recent">
-  <h2>Recent posts</h2>
-  <div class="entries-list">
-    {% for post in site.posts limit:6 %}
-      {% include archive-single.html type="list" %}
-    {% endfor %}
+<section class="home-widgets">
+  <div class="home-widget home-widget--blogger">
+    <h2 class="home-widget__title">Blogger</h2>
+    <ul class="home-posts">
+      {% for post in site.posts limit:5 %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a href="/blog/" class="btn btn--primary">All posts</a></p>
   </div>
-  <p><a href="/blog/" class="btn btn--primary">All posts</a></p>
-</div>
+
+  <div class="home-widget home-widget--about">
+    <h2 class="home-widget__title">About</h2>
+    <p class="home-about__name"><strong>Mark A. Wilson</strong><br><a href="https://x.com/DeveloperInfra">@DeveloperInfra</a></p>
+    <p>Husband, dog fosterer, and Senior Software Engineer obsessed with delivering bold AI, .NET Core, &amp; Angular/JS web solutions with an agile, consultative edge.</p>
+    <p>Beyond coding, I’m a husband and dog fosterer. I share my life with my wife and a houseful of rescue pups. I support her non-profit animal rescue and recharge on sandy beaches with crystal-clear waters. Connect with me to discuss tech, dogs, or innovation!</p>
+  </div>
+
+  <div class="home-widget home-widget--connect">
+    <h2 class="home-widget__title">Connect</h2>
+    <ul class="connect-grid">
+      {% for link in site.data.social %}
+      <li>
+        <a href="{{ link.url | relative_url }}" class="social-link" style="--brand: {{ link.color }};{% if link.dark %} --brand-dark: {{ link.dark }};{% endif %}" title="{{ link.name }}" aria-label="{{ link.name }}"{% unless link.icon == "rss" %} rel="me noopener"{% endunless %}>
+          {% include icons/{{ link.icon }}.svg %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
