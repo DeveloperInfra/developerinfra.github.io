@@ -1,0 +1,13 @@
+main:
+  - title: "Blogger"
+    url: /blog/
+  - title: "Coder"
+    url: /code/
+  - title: "Organizer"
+    url: /organize/
+  - title: "Speaker"
+    url: /speak/
+  - title: "Archive"
+    url: /year-archive/
+  - title: "Contact"
+    url: /contact/
