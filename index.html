@@ -1,4 +1,45 @@
 ---
-layout: home
-author_profile: true
+layout: splash
+title: "Mark A. Wilson"
+excerpt: "Developer, community organizer and speaker in Charlotte, NC."
+header:
+  overlay_image: /assets/images/2025/03/cropped-wdw.jpg
+  overlay_filter: 0.45
+  actions:
+    - label: "Read the blog"
+      url: "/blog/"
+feature_row:
+  - image_path: /assets/images/2015/01/coder.jpg
+    alt: "Code on GitHub"
+    title: "Coder"
+    excerpt: "coder: (noun) a person who designs, writes, and tests computer programs."
+    url: "/code/"
+    btn_label: "Read more"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/2015/01/organizer.jpg
+    alt: "Enterprise Developers Guild meeting"
+    title: "Organizer"
+    excerpt: "or·gan·iz·er: (noun) a person who organizes conferences, events, and user group meetups."
+    url: "/organize/"
+    btn_label: "Read more"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/2015/01/speaker.jpg
+    alt: "Conference schedule"
+    title: "Speaker"
+    excerpt: "speak·er: (noun) a person who speaks at conferences and events."
+    url: "/speak/"
+    btn_label: "Read more"
+    btn_class: "btn--primary"
 ---
+
+{% include feature_row %}
+
+<div class="home-recent">
+  <h2>Recent posts</h2>
+  <div class="entries-list">
+    {% for post in site.posts limit:6 %}
+      {% include archive-single.html type="list" %}
+    {% endfor %}
+  </div>
+  <p><a href="/year-archive/" class="btn btn--primary">All posts</a></p>
+</div>

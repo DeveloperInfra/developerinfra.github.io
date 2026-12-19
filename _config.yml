@@ -96,8 +96,6 @@ kramdown:
 
 # Outputting — same URLs as WordPress
 permalink: /:year/:month/:day/:title/
-paginate: 10
-paginate_path: /page:num/
 timezone: America/New_York
 
 # Plugins (all on the GitHub Pages allow-list)

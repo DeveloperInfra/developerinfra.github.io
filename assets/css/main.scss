@@ -1,0 +1,114 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+/* Colors and type carried over from the WordPress site */
+$wp-blue:      #1375a4;  // header band
+$wp-sky:       #27a8e0;  // accent / buttons
+$wp-charcoal:  #403f3f;  // top bar, menu, footer
+$wp-mist:      #f1f0f0;  // breadcrumb strip
+
+$global-font-family: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$header-font-family: $global-font-family;
+$sans-serif-narrow: $global-font-family;
+$primary-color: $wp-blue;
+$link-color: $wp-blue;
+$link-color-hover: darken($wp-blue, 12%);
+$link-color-visited: darken($wp-blue, 8%);
+$masthead-link-color: #fff;
+$masthead-link-color-hover: #fff;
+$footer-background-color: $wp-charcoal;
+
+@import "minimal-mistakes/skins/default";
+@import "minimal-mistakes";
+
+/* ---------- Masthead: blue band like WordPress ---------- */
+.masthead {
+  background: $wp-blue;
+  border-bottom: 4px solid $wp-charcoal;
+
+  .site-title { font-weight: 700; font-size: 1.35em; letter-spacing: .01em; }
+  .site-subtitle { color: rgba(#fff, .8); }
+}
+.greedy-nav {
+  background: $wp-blue;
+
+  a { color: #fff; font-weight: 700; }
+  .visible-links a:before { background: $wp-sky; height: 3px; }
+  button { background-color: $wp-blue; }
+  .hidden-links { background: $wp-charcoal; border-color: $wp-charcoal;
+    a { color: #fff; } a:hover { background: $wp-blue; color: #fff; }
+    &:before, &:after { border-color: $wp-charcoal transparent; }
+  }
+  .navicon, .navicon:before, .navicon:after { background: #fff; }
+  .greedy-nav__toggle:hover .navicon,
+  .greedy-nav__toggle:hover .navicon:before,
+  .greedy-nav__toggle:hover .navicon:after { background: $wp-mist; }
+}
+.search__toggle { color: #fff; &:hover { color: $wp-mist; } }
+
+/* ---------- Page heroes ---------- */
+.page__hero--overlay {
+  .page__title { font-weight: 700; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
+  .page__lead  { font-size: 1.1em; max-width: 40em; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+}
+
+/* ---------- Headings and links ---------- */
+.page__content {
+  h2 { color: $wp-blue; border-bottom: 1px solid $wp-mist; font-weight: 700; }
+  h2 a { text-decoration: none; }
+  a { text-underline-offset: 2px; }
+}
+.page__title, .archive__item-title { font-weight: 700; }
+.archive__item-title a { text-decoration: none; }
+
+/* ---------- Buttons ---------- */
+.btn--primary {
+  background-color: $wp-sky;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  &:hover { background-color: darken($wp-sky, 10%); }
+}
+
+/* ---------- Home: section cards ---------- */
+.feature__wrapper {
+  border-bottom: none;
+  @include breakpoint($large) {
+    display: flex;
+    &::after { display: none; }
+    .feature__item { display: flex; float: none; }
+    .feature__item .archive__item { display: flex; flex-direction: column; width: 100%; }
+    .feature__item .archive__item-body { flex: 1; display: flex; flex-direction: column; }
+    .feature__item .archive__item-body > p:last-child { margin-top: auto; }
+  }
+  .feature__item {
+    text-align: center;
+    .archive__item {
+      background: #fff;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 6px 18px rgba(0,0,0,.06);
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+      &:hover { transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,0,0,.1), 0 12px 28px rgba(0,0,0,.08); }
+    }
+    .archive__item-teaser { border-radius: 0; max-height: 200px; img { width: 100%; height: 200px; object-fit: cover; } }
+    .archive__item-body { padding: 0 1.25em 1.5em; }
+    .archive__item-title { text-transform: uppercase; letter-spacing: .06em; margin-top: 1em; }
+    .archive__item-excerpt { font-size: .9em; }
+  }
+}
+.home-recent {
+  h2 { color: $wp-blue; font-weight: 700; border-bottom: 1px solid $wp-mist; padding-bottom: .4em; }
+}
+
+/* ---------- Sidebar and footer ---------- */
+.author__name { color: $wp-charcoal; }
+.page__footer {
+  color: rgba(#fff, .75);
+  a, .page__footer-follow a { color: #fff; }
+  footer { margin-top: 2em; }
+}
