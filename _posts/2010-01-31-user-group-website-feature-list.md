@@ -10,7 +10,7 @@ tags:
   - "User Group"
 ---
 
-![Mousetrap](/assets/images/2011/01/mousetrap_thumb.jpg "mousetrap")Last week, I talked about the need and desire to [build a better mousetrap](/mwilson/archive/2010/01/24/building-a-better-mousetrap.aspx "Building a Better Mousetrap"). And by mousetrap, I mean user group website. If you think about it, a website is a good kind of mousetrap. You want people to easily find it. You want it to be enticing so that they want to learn more and get involved. And you want it to provide quality information so that they keep coming back.
+![Mousetrap](/assets/images/2011/01/mousetrap_thumb.jpg "mousetrap")Last week, I talked about the need and desire to [build a better mousetrap](/2010/01/24/building-a-better-mousetrap/ "Building a Better Mousetrap"). And by mousetrap, I mean user group website. If you think about it, a website is a good kind of mousetrap. You want people to easily find it. You want it to be enticing so that they want to learn more and get involved. And you want it to provide quality information so that they keep coming back.
 
 Of course, having a good website alone will not guarantee the success of the user group. That requires a strong leadership team putting on interesting and challenging meetings and events every month. If you build upon this foundation month after month, the world will beat a path to your door. And a quality user group website helps accomplish this.
 
@@ -26,7 +26,7 @@ These goals require the following high-level features:
 
 1. Clean, minimal site design viewable on “three screens”.
 2. Search engine friendly.
-3. [Reduced user interface friction](http://www.codinghorror.com/blog/archives/000866.html "Reducing User Interface Friction").
+3. [Reduced user interface friction](https://web.archive.org/web/20091225043256/http://www.codinghorror.com/blog/archives/000866.html "Reducing User Interface Friction").
 4. Member management.
 5. Communication management.
 6. Event management.

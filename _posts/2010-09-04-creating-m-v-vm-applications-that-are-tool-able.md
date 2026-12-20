@@ -70,7 +70,7 @@ One of the motivations for using the M-V-VM pattern is to be able to easily test
 - How can I test a ViewModel in isolation and why should I care?
 - What tools are available to help me write tests and run them?
 
-Since joining Microsoft two years ago [Karl Shifflett](http://karlshifflett.wordpress.com/) has been a [Cider Team](http://blogs.msdn.com/wpfsldesigner) Program Manager, working on the WPF and Silverlight Designer and recently transferred to the Prism Team at [Patterns and Practices](http://msdn.microsoft.com/practices/). He is very passionate about product quality and Microsoft customers. Karl is very well known in the .NET community, loves teaching and writing about the .NET platform.
+Since joining Microsoft two years ago [Karl Shifflett](https://web.archive.org/web/20101007104735/http://karlshifflett.wordpress.com/) has been a [Cider Team](http://blogs.msdn.com/wpfsldesigner) Program Manager, working on the WPF and Silverlight Designer and recently transferred to the Prism Team at [Patterns and Practices](https://web.archive.org/web/20101209135701/http://msdn.microsoft.com/practices/). He is very passionate about product quality and Microsoft customers. Karl is very well known in the .NET community, loves teaching and writing about the .NET platform.
 
 Before Microsoft, Karl was a software architect, former Microsoft MVP and Code Project MVP. He has been designing & developing business applications since 1989 and transitioned to .NET in March of 2003 writing ASP.NET applications. In April of 2007 he joined the list of WPF fanatics & evangelists.
 

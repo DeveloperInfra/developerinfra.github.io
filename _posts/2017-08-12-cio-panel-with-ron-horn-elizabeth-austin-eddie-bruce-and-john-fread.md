@@ -11,9 +11,9 @@ tags:
   - "Ron Horn"
 ---
 
-Join the [Enterprise Developers Guild](https://www.meetup.com/Enterprise-Developers-Guild/events/236625763/) and me on Tuesday, August 22, at 6:00 PM in the Multi-Purpose Room (MPR) of the Microsoft Charlotte Office. Join an impressive panel of experienced CIOs, CTOs, and Chief Geeks to hear where this industry and market is heading. The panel moderator will be John Fread, Co-Founder & Chief Operating Officer of [Logical Advantage](https://logicaladvantage.com/). The panelists include:
+Join the [Enterprise Developers Guild](https://www.meetup.com/Enterprise-Developers-Guild/events/236625763/) and me on Tuesday, August 22, at 6:00 PM in the Multi-Purpose Room (MPR) of the Microsoft Charlotte Office. Join an impressive panel of experienced CIOs, CTOs, and Chief Geeks to hear where this industry and market is heading. The panel moderator will be John Fread, Co-Founder & Chief Operating Officer of Logical Advantage. The panelists include:
 
-- Ron Horn, Chief Technology Officer, [Cardinal Innovations Healthcare](https://www.cardinalinnovations.org/)
+- Ron Horn, Chief Technology Officer, [Cardinal Innovations Healthcare](https://web.archive.org/web/20170531104827/https://www.cardinalinnovations.org/)
 - Elizabeth Austin, Chief Information Officer, [Curvature](https://www.curvature.com/)
 - Eddie Bruce, Director, Business Technology Operations, [SnapAV](https://www.snapav.com/)
 

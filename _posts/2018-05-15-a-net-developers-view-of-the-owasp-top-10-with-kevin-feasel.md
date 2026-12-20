@@ -14,6 +14,6 @@ Join the [Enterprise Developers Guild](https://www.meetup.com/Enterprise-Develop
 
 The meeting presenter is **Kevin Feasel**.
 
-Kevin Feasel is a Data Platform MVP and Engineering Manager of the Predictive Analytics team at ChannelAdvisor, where he specializes in T-SQL and R development, fighting with Kafka, and pulling rabbits out of hats on demand. He is the lead contributor to [Curated SQL](http://www.curatedsql.com/), a contributing author to [Tribal SQL](http://www.tribalsql.com/), and one of the contributors behind [We Speak Linux](http://www.wespeaklinux.com/). A resident of Durham, North Carolina, he can be found cycling the trails along the triangle whenever the weather’s nice enough.
+Kevin Feasel is a Data Platform MVP and Engineering Manager of the Predictive Analytics team at ChannelAdvisor, where he specializes in T-SQL and R development, fighting with Kafka, and pulling rabbits out of hats on demand. He is the lead contributor to [Curated SQL](http://www.curatedsql.com/), a contributing author to [Tribal SQL](https://web.archive.org/web/20180607230851/http://www.tribalsql.com/), and one of the contributors behind [We Speak Linux](https://web.archive.org/web/20180609141959/http://www.wespeaklinux.com/). A resident of Durham, North Carolina, he can be found cycling the trails along the triangle whenever the weather’s nice enough.
 
 The meeting sponsor is **[TEKsystems](http://www.teksystems.com/)**.

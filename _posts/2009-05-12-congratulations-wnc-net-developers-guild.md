@@ -10,7 +10,7 @@ tags:
   - "WNCDOTNET"
 ---
 
-![1st Birthday Cake](/assets/images/2011/01/1stbirthdaycake.jpg "1st Birthday Cake") Hearty congratulations go out to Dave Kolb and everyone at the [WNC .NET Developers Guild](http://wncdotnet.com/ "WNC .NET Developers Guild"). They are celebrating their first anniversary tonight! Happy Birthday Dave!
+![1st Birthday Cake](/assets/images/2011/01/1stbirthdaycake.jpg "1st Birthday Cake") Hearty congratulations go out to Dave Kolb and everyone at the [WNC .NET Developers Guild](https://web.archive.org/web/20090326091802/http://wncdotnet.com/ "WNC .NET Developers Guild"). They are celebrating their first anniversary tonight! Happy Birthday Dave!
 
 > The WNC .NET Developers Guild is an independent, all volunteer organization, dedicated to promoting Microsoft .NET technology and education to the software developer community of Asheville, NC and the surrounding areas.
 

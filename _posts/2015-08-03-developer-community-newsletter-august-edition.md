@@ -11,6 +11,6 @@ tags:
   - "Enterprise Developers Guild"
 ---
 
-The latest Guild news, events, and developer community announcements for August 2015: DevOps with VSO and TFS, Blend Conference, and Community Calendar – [Developer Community Newsletter: August Edition](http://eepurl.com/buWALX).
+The latest Guild news, events, and developer community announcements for August 2015: DevOps with VSO and TFS, Blend Conference, and Community Calendar – [Developer Community Newsletter: August Edition](https://us3.campaign-archive.com/home/?u=1d77932045aef9bfcd21b4412&id=e04c493e78).
 
-Around the first of every month, I collate the latest [Enterprise Developers Guild](http://developersguild.org/) news, events, and developer community announcements into an awesome little newsletter. I call it the [Developer Community Newsletter](http://us3.campaign-archive2.com/home/?u=1d77932045aef9bfcd21b4412&id=e04c493e78) (hence the ingenious name, don’t you think?). If you [subscribe](http://eepurl.com/I0ty5) (to the Guild mailing list), I’ll hand-deliver it to your inbox too!
+Around the first of every month, I collate the latest [Enterprise Developers Guild](http://developersguild.org/) news, events, and developer community announcements into an awesome little newsletter. I call it the [Developer Community Newsletter](https://us3.campaign-archive.com/home/?u=1d77932045aef9bfcd21b4412&id=e04c493e78) (hence the ingenious name, don’t you think?). If you [subscribe](https://us3.campaign-archive.com/home/?u=1d77932045aef9bfcd21b4412&id=e04c493e78) (to the Guild mailing list), I’ll hand-deliver it to your inbox too!

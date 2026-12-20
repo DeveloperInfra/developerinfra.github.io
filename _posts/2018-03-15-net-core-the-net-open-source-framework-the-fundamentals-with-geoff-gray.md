@@ -23,4 +23,4 @@ The meeting presenter is **Geoff Gray**.
 
 Geoff Gray is a Senior Application Performance Test Consultant and owner of Gray Test Consulting. He has a degree in Computer and Electrical Engineering and extensive experience helping companies in the IT industry improve their applications’ stability, maintainability, and performance while also teaching them how to manage these environments moving forward. He believes in “teaching people how to fish.” He earned much of his experience during his 24+ years working for Microsoft in technical delivery roles.
 
-The meeting sponsor is **[Logical Advantage](http://www.logicaladvantage.com/)**.
+The meeting sponsor is **Logical Advantage**.

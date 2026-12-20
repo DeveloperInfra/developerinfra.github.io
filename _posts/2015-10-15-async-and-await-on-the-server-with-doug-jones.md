@@ -16,4 +16,4 @@ The meeting presenter is **Doug Jones**.
 
 Doug Jones has been developing software for about a decade. He is currently a developer at Lending Tree and has spent most of his career in financial organizations. He has been a proud member of the Enterprise Developers Guild for many years now, and most importantly, he has learned the wrong way to do things so you don’t have to!
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.

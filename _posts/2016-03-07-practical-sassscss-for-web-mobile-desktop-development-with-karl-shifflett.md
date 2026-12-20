@@ -18,4 +18,4 @@ Since 1989 Karl has architected and developed desktop, web, and mobile software 
 
 His passions are Cross-platform development, Aurelia, Nodejs, ES6, Electron, WPF, ASP.NET, AngularJS, Cordova, IoT, Ionic, Firebase, creating Visual Studio tools, software architecture, designing frameworks, and mentoring.  You can follow him on Twitter at [@kdawg02](https://twitter.com/kdawg02).
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.

@@ -18,4 +18,4 @@ The meeting presenter is **Lloyd Faulkner**.
 
 Lloyd Faulkner is the Charlotte AppDev Practice Manager at Cardinal Solutions, an IT consulting company with almost 500 consultants across 7 offices, over 100 of which are based in Charlotte. Lloyd has almost 18 years of experience as a developer and has lead several multi-year projects with teams ranging from 3-10+ developers. His current client project is working with ~10 other teams to develop a microservices-based application in Azure and using VSTS for DevOps. Lloyd’s team at Cardinal specializes in large-scale, native cloud SaaS solutions. This is done in collaboration with other Cardinal practices that concentrate on UX architecture and design, build Android, iOS, AR/VR, and enterprise web applications, deploy and define governance and user adoption practices for Office 365, and that have expertise in BI, big data analytics, and data science.
 
-The meeting sponsor is **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting sponsor is **Logical Advantage**.

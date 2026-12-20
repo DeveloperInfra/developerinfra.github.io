@@ -16,6 +16,6 @@ Real-time applications are dominating the industry! Data is the main ingredient 
 
 The meeting presenter is **Riccardo Terrell**.
 
-Riccardo Terrell is a seasoned software engineer and Microsoft MVP who is passionate about functional programming. He is active in the .NET community and the author of “Functional Concurrency in .NET,” which features how to develop highly-scalable systems in F# & C#. Riccardo believes in polyglot programming as a mechanism for finding the right tool for the job. You can read his blog at [www.rickyterrell.com](http://www.rickyterrell.com/) and follow him on Twitter at [@TRikace](https://twitter.com/TRikace).
+Riccardo Terrell is a seasoned software engineer and Microsoft MVP who is passionate about functional programming. He is active in the .NET community and the author of “Functional Concurrency in .NET,” which features how to develop highly-scalable systems in F# & C#. Riccardo believes in polyglot programming as a mechanism for finding the right tool for the job. You can read his blog at www.rickyterrell.com and follow him on Twitter at [@TRikace](https://twitter.com/TRikace).
 
 The meeting sponsor is **[TEKsystems](http://www.teksystems.com/)**.

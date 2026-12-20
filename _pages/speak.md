@@ -20,8 +20,8 @@ Please click the session title link to view the abstract as well as to find link
 
 “Most modern applications require security. However, single page applications (SPAs) introduce unique challenges when it comes to authentication. In general, traditional session-based authentication isn’t a good fit for stateless SPAs. A better approach is to use OAuth tokens provided by a security token service. In this talk, we are going to look at how to build Angular applications that use token-based authentication. Our security token service will be running IdentityServer, an OpenID Connect provider and OAuth 2.0 server framework for ASP.NET.”
 
-- [Triangle .NET User Group](https://www.meetup.com/preview/TRINUG/events/243777895) on October 11, 2017 @ 6:00 PM
-- [Atlanta Code Camp](https://www.atlantacodecamp.com/2017) on September 16, 2017, @ 10:40 AM
+- [Triangle .NET User Group](https://www.meetup.com/trinug/events/243777895/) on October 11, 2017 @ 6:00 PM
+- Atlanta Code Camp on September 16, 2017, @ 10:40 AM
 - [Enterprise Developers Guild](https://www.meetup.com/Enterprise-Developers-Guild/events/236625664/) on May 23, 2017, @ 6:00 PM
 - [CodeStock](http://www.codestock.org/) on May 6, 2017, @ 12:55 PM
 
@@ -31,7 +31,7 @@ Please click the session title link to view the abstract as well as to find link
 
 - [Video Recording](/2016/12/10/recording-authentication-using-openid-connect-and-oauth2/)
 - [Logical Advantage Charlotte Tech Talks](https://www.meetup.com/Logical-Advantage-Charlotte-Tech-Talks/events/235019461/) on November 15, 2016, @ 11:30 AM
-- [Atlanta Code Camp](https://www.atlantacodecamp.com/2016) on October 15, 2016, @ 1:00 PM
+- Atlanta Code Camp on October 15, 2016, @ 1:00 PM
 - [Charlotte ALT.NET](https://www.meetup.com/CharlotteAltNet/events/231341080/) on September 13, 2016, @ 6:00 PM
 - [CodeStock](http://www.codestock.org/) on July 16, 2016, @ 3:35 PM
 
@@ -57,8 +57,8 @@ Join Mark as he shows you a practical, no-BS intro to Azure from the perspective
 
 - [Video Recording](/2015/01/07/recording-attack-of-virtual-machines-and-websites/)
 - [Logical Advantage Charlotte Tech Talks](http://www.meetup.com/Logical-Advantage-Charlotte-Tech-Talks/events/212238972/) on November 18, 2014, @ 11:30 AM
-- [Raleigh Code Camp 2014](http://codecamp.org/Raleigh) on November 8, 2014, @ 2:45 PM
-- [Atlanta Code Camp 2014](https://www.atlantacodecamp.com/2014) on October 11th, 2014, @ 3:50 PM
+- [Raleigh Code Camp 2014](https://web.archive.org/web/20160604141805/http://codecamp.org/Raleigh) on November 8, 2014, @ 2:45 PM
+- Atlanta Code Camp 2014 on October 11th, 2014, @ 3:50 PM
 
 ## [Microsoft Azure Hands-On Workshop](https://github.com/DeveloperInfra/Abstracts/tree/master/06-Microsoft-Azure-Hands-On-Workshop)
 
@@ -70,15 +70,15 @@ Join Mark as he shows you a practical, no-BS intro to Azure from the perspective
 
 “You can build Windows Store apps using JavaScript and reuse your skills, existing code, and even popular frameworks. But should you? How is an app different from a website? How do you get popular JS frameworks to work without crashing your app? In this session, we will answer these questions and also share some best tips and pragmatic advice for building Windows Store apps using JavaScript.”
 
-- [Raleigh Code Camp 2013](http://codecamp.org/Raleigh) on November 9, 2013, @ 1:00 PM
-- [Atlanta Code Camp 2013](https://www.atlantacodecamp.com/2013) on August 24, 2013, @ 3:50 PM
+- [Raleigh Code Camp 2013](https://web.archive.org/web/20160604141805/http://codecamp.org/Raleigh) on November 9, 2013, @ 1:00 PM
+- Atlanta Code Camp 2013 on August 24, 2013, @ 3:50 PM
 
 ## [Using jQuery To Build Windows Store Apps](https://github.com/DeveloperInfra/Abstracts/tree/master/04-Using-jQuery-To-Build-Windows-Store-Apps)
 
 “You can build Windows Store Apps with the JavaScript with HTML5 and Cascading Style Sheets (CSS) template, and reuse your existing jQuery skills and code. But should you? How is an app different from a website? In this session, I’ll answer these questions and also share some best tips and pragmatic advice for using jQuery in Windows Store apps.”
 
 - [Video Recording](/2013/06/26/recording-using-jquery-to-build-windows-store-apps/)
-- [Logical Advantage](http://www.logicaladvantage.com/) Lunch and Learn on June 12, 2013, @ 11:30 AM
+- Logical Advantage Lunch and Learn on June 12, 2013, @ 11:30 AM
 - [Charlotte ALT.NET](http://www.meetup.com/CharlotteAltNet/events/119121052/) on June 11, 2013, @ 6:00 PM
 
 ## [Deconstructing ASP.NET MVC with AJAX and jQuery](https://github.com/DeveloperInfra/Abstracts/tree/master/03-Deconstructing-ASPNET-MVC-with-AJAX-and-jQuery)

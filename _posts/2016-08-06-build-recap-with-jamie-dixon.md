@@ -20,4 +20,4 @@ Jamie has a BSCS in Computer Science and a Master’s in Public Health. He is th
 
 Jamie lives in Cary, North Carolina with his wonderful wife Jill and their three awesome children: Sonoma, Sawyer, and Sloan. He blogs weekly at [jamessdixon.wordpress.com](https://jamessdixon.wordpress.com/) and can be found on Twitter [@jamie_dixon](https://twitter.com/jamie_dixon).
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.

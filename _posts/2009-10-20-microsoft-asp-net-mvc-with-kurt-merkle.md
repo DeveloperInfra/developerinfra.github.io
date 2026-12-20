@@ -13,4 +13,4 @@ Join me and the [Enterprise Developers Guild](http://www.developersguild.org/) o
 
 Not an expert dissertation, but more than a “Hello World” introduction to a new technology, this presentation will hopefully provide some insight into the workings of the MVC framework.
 
-The meeting is sponsored by [Logical Advantage](http://www.logicaladvantage.com/).
+The meeting is sponsored by Logical Advantage.

@@ -14,6 +14,6 @@ Join the [Enterprise Developers Guild](https://www.meetup.com/Enterprise-Develop
 
 The meeting presenter is **Jim Christopher**.
 
-Jim Christopher has over 20 years of professional software development experience in aerospace, defense, education, gaming, communications, and IT. He has an MA in Cognitive Psychology from the University of Arizona, where he researched perception, learning, memory, and sensory prosthesis. Jim is a Director of Technology Curriculum at Pluralsight, curating Data Professional and Developer content. He likes to crochet, walk his dog, and build tiny houses. Learn more about Jim at [www.beefycode.com](http://www.beefycode.com/) or follow him on Twitter [@beefarino](https://twitter.com/beefarino).
+Jim Christopher has over 20 years of professional software development experience in aerospace, defense, education, gaming, communications, and IT. He has an MA in Cognitive Psychology from the University of Arizona, where he researched perception, learning, memory, and sensory prosthesis. Jim is a Director of Technology Curriculum at Pluralsight, curating Data Professional and Developer content. He likes to crochet, walk his dog, and build tiny houses. Learn more about Jim at www.beefycode.com or follow him on Twitter [@beefarino](https://twitter.com/beefarino).
 
 The meeting sponsor is [**Signature Consultants**](http://www.sigconsult.com/).

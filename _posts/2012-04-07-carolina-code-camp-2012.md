@@ -10,7 +10,7 @@ tags:
   - "Enterprise Developers Guild"
 ---
 
-![Carolina Code Camp](/assets/images/2011/01/carolinacodecamp.jpg "Carolina Code Camp") The [Enterprise Developers Guild](http://www.developersguild.org/) in Charlotte has joined with [Microsoft](http://www.microsoft.com/) and [Central Piedmont Community College](http://www.cpcc.edu/) (CPCC) [Association for Computing Machinery](http://www.cpcc.edu/acm) (ACM) to present the 12th MSDN Code Camp to be held in Charlotte. Please join me and fellow developers and code enthusiasts on Saturday, May 5, 2012, at the CPCC Levine Campus in Matthews, NC. Everyone is invited to attend and/or speak.
+![Carolina Code Camp](/assets/images/2011/01/carolinacodecamp.jpg "Carolina Code Camp") The [Enterprise Developers Guild](http://www.developersguild.org/) in Charlotte has joined with [Microsoft](http://www.microsoft.com/) and [Central Piedmont Community College](http://www.cpcc.edu/) (CPCC) [Association for Computing Machinery](https://web.archive.org/web/20100410090143/http://www.cpcc.edu/acm) (ACM) to present the 12th MSDN Code Camp to be held in Charlotte. Please join me and fellow developers and code enthusiasts on Saturday, May 5, 2012, at the CPCC Levine Campus in Matthews, NC. Everyone is invited to attend and/or speak.
 
 Get in-depth exposure to exciting new developer technologies. Sessions will range from presentations, to hands on labs, to informal “chalk talks”. We will have a mix of speakers including Microsoft MVPs, authors, and most importantly, local developers just like you! And thanks to the generosity of our contributors, we will be able to provide breakfast, lunch, snacks, and lots of swag.
 

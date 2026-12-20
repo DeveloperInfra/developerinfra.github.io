@@ -26,4 +26,4 @@ Mark your calendars! The Charlotte Code Camp – Spring 2009 will be held on Sat
 
 The call for speakers is open! If you have expertise on a topic above and think other people in the community will be interested, register as a speaker now.
 
-So mark your calendar and come join me on Saturday, March 28, at the Levine Campus of CPCC for Charlotte Code Camp – Spring 2009! Please go to [www.developersguild.org/codecamp](http://www.developersguild.org/codecamp) to learn more.
+So mark your calendar and come join me on Saturday, March 28, at the Levine Campus of CPCC for Charlotte Code Camp – Spring 2009! Please go to www.developersguild.org/codecamp to learn more.

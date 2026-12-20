@@ -16,4 +16,4 @@ The meeting presenter is **Elaine Cahill**.
 
 Elaine Cahill received a Bachelor of Science from North Carolina State University in 2008 — Go Pack! Microsoft Certified Professional 2000. Microsoft Certified Solution Developer Visual Studio 6.0 2001. Experienced manager and full stack .NET/SQL developer 10+ years. Work experience using web forms, MVC, C#, SOA, jQuery, HTML5 and a bit of everything in between. American Citizen but grew up in Manchester, England.
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.

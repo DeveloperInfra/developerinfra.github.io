@@ -16,7 +16,7 @@ The meeting presenter is **Mark Wilson**…wait, that’s me!
 
 Software craftsman, consultant and agile .NET/JavaScript web developer. User group leader and event planner. A loving husband, dog foster, and Disney aficionado.
 
-Mark specializes in cloud computing and web application development. He is a Senior Developer at [Logical Advantage](http://logicaladvantage.com/) in Charlotte, NC.
+Mark specializes in cloud computing and web application development. He is a Senior Developer at Logical Advantage in Charlotte, NC.
 
 Mark lives with his wife and a house full of dogs, most of them being foster dogs. Hobbies include helping his wife with her non-profit animal rescue, promoting the development community, and everything Disney. Learn more about Mark at [www.DeveloperInfra.com](http://developerinfra.com/) or follow him on Twitter [@DeveloperInfra](http://twitter.com/DeveloperInfra).
 

@@ -13,7 +13,7 @@ Windows 8 launches in a little more than 19 days from now. The personal challeng
 
 But what makes this even more challenging is that I have virtually no idea what it’s going to take. Up till now, I’ve almost completely ignored this kind of application development. You see, I’m a web guy. I like to build websites and my day job is to build web applications for my corporate employer. I’ve been building web applications for more than ten years. It’s what gets me up in the morning and usually keeps me up late at night.
 
-The good news is that I do know where to start. And that’s at [www.generationapp.com](http://www.generationapp.com "Generation App") and their Build Your App in 30 Days online course. All you have to do is sign up for free to get started. You’ll receive:
+The good news is that I do know where to start. And that’s at [www.generationapp.com](https://web.archive.org/web/20120615164421/http://www.generationapp.com "Generation App") and their Build Your App in 30 Days online course. All you have to do is sign up for free to get started. You’ll receive:
 
 - Insider tips and tricks on Windows 8 application development.
 - Personal on-the-phone access to a Windows 8 architect.

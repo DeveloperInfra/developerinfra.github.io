@@ -18,4 +18,4 @@ The meeting presenter is **Matt Duffield**.
 
 Matt Duffield is a software architect designing and developing enterprise applications. He runs a small consulting company, Duffield Consulting. He specializes in enterprise solutions using the latest and greatest technology available. He also provides training and mentoring on .NET, WPF, Windows 8/10 development. He is also a Microsoft MVP in Windows Development. You can read his blog at [mattduffield.wordpress.com](http://mattduffield.wordpress.com/) and follow him on Twitter at [@mattduffield](https://twitter.com/mattduffield).
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.

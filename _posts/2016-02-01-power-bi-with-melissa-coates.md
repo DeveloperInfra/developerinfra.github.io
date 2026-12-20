@@ -14,6 +14,6 @@ Join me and the [Enterprise Developers Guild](http://www.meetup.com/Enterprise-D
 
 The meeting presenter is **Melissa Coates**.
 
-Melissa Coates is a solution architect based in Charlotte, NC. As a BI Architect with BlueGranite, she specializes in delivering BI and Data Warehousing solutions using Corporate and Self-Service BI tools, on-premises and in the cloud. Formerly a CPA, Melissa is ridiculously proud to be an IT geek and downright giddy to be a Data Platform MVP. When Melissa steps away from the keyboard, you can probably find her hanging out with her border collie, paddle boarding, playing in the garden, or with her nose in a book. You can read Melissa’s blog at [www.sqlchick.com](http://www.sqlchick.com/) and follow her on Twitter at [@SQLChick](https://twitter.com/SQLChick).
+Melissa Coates is a solution architect based in Charlotte, NC. As a BI Architect with BlueGranite, she specializes in delivering BI and Data Warehousing solutions using Corporate and Self-Service BI tools, on-premises and in the cloud. Formerly a CPA, Melissa is ridiculously proud to be an IT geek and downright giddy to be a Data Platform MVP. When Melissa steps away from the keyboard, you can probably find her hanging out with her border collie, paddle boarding, playing in the garden, or with her nose in a book. You can read Melissa’s blog at www.sqlchick.com and follow her on Twitter at [@SQLChick](https://twitter.com/SQLChick).
 
 The meeting is sponsored by **[TEKsystems](http://www.teksystems.com/)**.

@@ -18,6 +18,6 @@ The key to better programs is knowing which languages to choose for the designed
 
 The meeting presenter is **Riccardo Terrell**.
 
-Riccardo Terrell is a seasoned software engineer and Microsoft MVP who is passionate about functional programming. He is active in the .NET community and the author of “Functional Concurrency in .NET,” which features how to develop highly-scalable systems in F# & C#. Riccardo believes in polyglot programming as a mechanism for finding the right tool for the job. You can read his blog at [www.rickyterrell.com](http://www.rickyterrell.com/ "www.rickyterrell.com") and follow him on Twitter at @TRikace.
+Riccardo Terrell is a seasoned software engineer and Microsoft MVP who is passionate about functional programming. He is active in the .NET community and the author of “Functional Concurrency in .NET,” which features how to develop highly-scalable systems in F# & C#. Riccardo believes in polyglot programming as a mechanism for finding the right tool for the job. You can read his blog at www.rickyterrell.com and follow him on Twitter at @TRikace.
 
 The meeting sponsor is **[Signature Consultants](http://www.sigconsult.com/)**.

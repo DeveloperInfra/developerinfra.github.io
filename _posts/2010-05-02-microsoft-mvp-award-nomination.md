@@ -18,7 +18,7 @@ For those of you who may not know, here is a high-level summary of the MVP award
 >
 > – Microsoft MVP Award Nomination Email
 
-I guess I should start my nomination acceptance speech by profusely thanking Microsoft as well as everyone who nominated me. Unfortunately, I’m not completely certain who those people are. While I could guess (in no particular order: [Bill J.](http://geekswithblogs.net/bjones/), [Brian H.](http://structuretoobig.com/), [Glen G.](http://blogs.msdn.com/GlenGordon/), and/or [Rob Z.](http://www.robzelt.com/)), I would much rather update this post accordingly after I know for certain who to properly thank. I certainly don’t want to leave anyone out!
+I guess I should start my nomination acceptance speech by profusely thanking Microsoft as well as everyone who nominated me. Unfortunately, I’m not completely certain who those people are. While I could guess (in no particular order: [Bill J.](http://geekswithblogs.net/bjones/), [Brian H.](https://web.archive.org/web/20100528140356/http://structuretoobig.com/), [Glen G.](http://blogs.msdn.com/GlenGordon/), and/or [Rob Z.](http://www.robzelt.com/)), I would much rather update this post accordingly after I know for certain who to properly thank. I certainly don’t want to leave anyone out!
 
 ## Please Help
 

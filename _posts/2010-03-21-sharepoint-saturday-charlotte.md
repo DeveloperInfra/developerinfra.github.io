@@ -12,6 +12,6 @@ Join me on Saturday, April 10th at the Levine Campus of CPCC in Matthews, NC for
 
 SharePoint Saturday Charlotte is FREE, open to the public, and is your local chance to immerse yourself in SharePoint!
 
-Seats are limited so do not wait! For more information, visit our web site at [www.sharepointsaturday.org/charlotte](http://www.sharepointsaturday.org/charlotte) or use the following link to register now: <http://www.clicktoattend.com/?id=145656>
+Seats are limited so do not wait! For more information, visit our web site at [www.sharepointsaturday.org/charlotte](https://web.archive.org/web/20111101121341/http://www.sharepointsaturday.org/charlotte).
 
 [Brian Gough](http://briangoughblogs.blogspot.com/), SharePoint Saturday Charlotte Lead, is sure to put on a good event you won’t want to miss!

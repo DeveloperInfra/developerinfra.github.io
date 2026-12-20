@@ -22,4 +22,4 @@ Eric served in the US Air Force for almost 22 years and retired in 1987.
 
 Eric and his wife Diane live in Fort Mill, SC.
 
-The meeting is sponsored by **[Logical Advantage](http://logicaladvantage.com/)**.
+The meeting is sponsored by **Logical Advantage**.
