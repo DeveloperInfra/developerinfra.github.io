@@ -1,0 +1,38 @@
+# Settings for the monthly link check (.github/workflows/link-check.yml).
+# Run it locally after a build:  lychee --config lychee.toml --root-dir "$PWD/_site" _site
+
+# Real browser user agent: several sites refuse unknown clients
+user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+max_concurrency = 8
+timeout = 30
+max_retries = 3
+retry_wait_time = 5
+
+# 403 and 429: Cloudflare-protected sponsor sites and Wikipedia refuse automated
+# checks but work in a browser
+accept = ["200..=299", "403", "429"]
+
+include_mail = false
+
+exclude = [
+  # Share buttons on every post; those endpoints reject automated requests
+  '^https://(www\.)?facebook\.com/sharer',
+  '^https://(twitter|x)\.com/intent/',
+  '^https://(www\.)?linkedin\.com/share',
+  '^https://bsky\.app/intent/',
+  # Social profiles that block automated checks (they load in a browser)
+  '^https?://(www\.)?(twitter|x)\.com/',
+  '^https?://(www\.)?linkedin\.com/',
+  '^https?://(www\.)?facebook\.com/',
+  '^https?://(www\.)?instagram\.com/',
+  # This site's own absolute address (canonical, feed, preview images): checked as local files
+  '^https?://(www\.)?developerinfra\.com/',
+  # Works in a browser, but its server breaks lychee's HTTP/2 requests
+  '^https://camp\.nc/',
+  # Font preconnect hints and similar, not pages
+  '^https://fonts\.(googleapis|gstatic)\.com',
+]
+
+# Build artifacts that aren't pages
+exclude_path = ['_site/assets/js/lunr', '_site/redirects\.json']

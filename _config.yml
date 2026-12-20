@@ -42,6 +42,9 @@ exclude:
   - tools
   - .bundle
   - .jekyll-cache
+  - lychee.toml
+  - link-check-report.md
+  - issue.md
 keep_files:
   - .git
 

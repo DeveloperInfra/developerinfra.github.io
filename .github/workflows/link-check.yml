@@ -1,0 +1,58 @@
+# Monthly link check: builds the site, checks every internal and external link with
+# lychee (settings in lychee.toml), and keeps one open issue listing broken links.
+# Run it any time from the Actions tab: Link check → Run workflow.
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 13 1 * *"   # 1st of each month, 8 or 9 AM in Charlotte
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build the site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --root-dir ${{ github.workspace }}/_site --no-progress _site
+          output: link-check-report.md
+          fail: false
+
+      - name: Open or update the broken-links issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXIT: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          gh label create link-check --color B60205 --description "Broken links found by the monthly check" 2>/dev/null || true
+          issue=$(gh issue list --label link-check --state open --json number --jq '.[0].number')
+          if [ "$EXIT" != "0" ]; then
+            { echo "The monthly link check found broken links on $(date -u +%Y-%m-%d)."
+              echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+              echo; cat link-check-report.md; } > issue.md
+            if [ -n "$issue" ]; then
+              gh issue edit "$issue" --body-file issue.md
+              gh issue comment "$issue" --body "Updated with the $(date -u +%Y-%m-%d) check."
+            else
+              gh issue create --title "Broken links found" --label link-check --body-file issue.md
+            fi
+          elif [ -n "$issue" ]; then
+            gh issue close "$issue" --comment "The $(date -u +%Y-%m-%d) check found no broken links."
+          fi
