@@ -55,3 +55,10 @@ tags: [Jekyll]
 
 Post body in Markdown.
 ```
+
+## Custom domain
+
+The site is served at `https://www.developerinfra.com/`. The `CNAME` file and `url:` in
+`_config.yml` name that address. DNS (at DNSimple): `www` is a CNAME to
+`developerinfra.github.io`, and the bare domain is an ALIAS to `developerinfra.github.io`, so
+it redirects to `www`.

@@ -49,6 +49,6 @@ x = 110 + 340 + 70
 d.text((x, 205), "Mark A. Wilson", font=font(sg_ttf, 78, 700), fill="white")
 d.text((x, 310), "Senior Software Engineer", font=font(inter_ttf, 36, 500), fill=(220, 245, 241))
 d.text((x, 360), "Charlotte, NC", font=font(inter_ttf, 36, 400), fill=(220, 245, 241))
-d.text((x, 445), "developerinfra.github.io", font=font(inter_ttf, 28, 600), fill=(153, 246, 228))
+d.text((x, 445), "developerinfra.com", font=font(inter_ttf, 28, 600), fill=(153, 246, 228))
 card.save(f"{out}/og-default.png", optimize=True)
 print("ok")
