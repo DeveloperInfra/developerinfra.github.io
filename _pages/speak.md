@@ -35,7 +35,7 @@ Please click the session title link to view the abstract as well as to find link
 - [Charlotte ALT.NET](https://www.meetup.com/CharlotteAltNet/events/231341080/) on September 13, 2016, @ 6:00 PM
 - [CodeStock](http://www.codestock.org/) on July 16, 2016, @ 3:35 PM
 
-## [How to Be More Productive With Slack](https://speakerdeck.com/developerinfra/how-to-be-more-productive-with-slack)
+## [How to Be More Productive With Slack](https://github.com/DeveloperInfra/Abstracts/tree/master/11-How-to-Be-More-Productive-With-Slack)
 
 “Slack brings all your communication together in one place. It’s real-time messaging, archiving and search for modern teams. Organize your team conversations in open channels. Make a channel for a project, a topic, a team, or anything so that everyone has a view of all that’s going on.”
 
