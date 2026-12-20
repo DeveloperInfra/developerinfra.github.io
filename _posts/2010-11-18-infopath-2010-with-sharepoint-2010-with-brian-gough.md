@@ -13,4 +13,4 @@ Join me and the [Enterprise Developers Guild](http://www.developersguild.org/) o
 
 [Brian Gough](http://briankgough.wordpress.com/) is a SharePoint consultant with Signature Consultants. He has been working with SharePoint for more than 6 years. He has assumed responsibilities as a SharePoint Administrator and a Developer. He has worked with both Windows SharePoint Services and SharePoint Server. He is a certified instructor, was recognized as a SharePoint MVP for two years, and is a board member of the Charlotte SharePoint User Group and the Enterprise Developers Guild.
 
-The meeting is sponsored by [Apex Systems](http://www.apexsystemsinc.com/).
+The meeting is sponsored by [Apex Systems](https://www.apexsystems.com/).

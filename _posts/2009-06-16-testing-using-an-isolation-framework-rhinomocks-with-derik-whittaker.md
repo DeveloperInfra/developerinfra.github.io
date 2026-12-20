@@ -9,7 +9,7 @@ tags:
   - "Enterprise Developers Guild"
 ---
 
-Join me and the [Enterprise Developers Guild](http://www.developersguild.org/) on Tuesday, June 23, at 6:00 PM in the Mt. Kilimanjaro Room at the Charlotte Microsoft Campus to hear how to take your tests to the next level by learning how to utilize an Isolation Framework to remove dependencies from your tests. Our speaker is Derik Whittaker, C# MVP, a member of the [ASPInsiders](http://aspinsiders.com/) group, and author/maintainer of [DimeCasts.Net](http://www.dimecasts.net/).
+Join me and the [Enterprise Developers Guild](http://www.developersguild.org/) on Tuesday, June 23, at 6:00 PM in the Mt. Kilimanjaro Room at the Charlotte Microsoft Campus to hear how to take your tests to the next level by learning how to utilize an Isolation Framework to remove dependencies from your tests. Our speaker is Derik Whittaker, C# MVP, a member of the [ASPInsiders](http://aspinsiders.com/) group, and author/maintainer of [DimeCasts.Net](https://web.archive.org/web/20091025150530/http://www.dimecasts.net/).
 
 Developing for Dollars, our year-long focus on providing you with the skills to create successful applications and connecting you with the right organizations to make money from your work, continues. This session will walk through the progression of testing with an Isolation Framework. In the session we will learn how testing in isolation will help remove dependencies which are out of our scope so we are able to create cleaner, simpler and more manageable tests.
 
