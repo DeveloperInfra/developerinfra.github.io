@@ -64,15 +64,11 @@ kramdown:
 
 # Outputting — same URLs as WordPress
 permalink: /:year/:month/:day/:title/
-# Pagination: only the Blogger page (blog/index.html) is paginated
-paginate: 10
-paginate_path: /blog/page:num/
 timezone: America/New_York
 
 # Plugins (all on the GitHub Pages allow-list)
 plugins:
   - jekyll-remote-theme
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed

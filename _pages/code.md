@@ -10,7 +10,7 @@ header:
 
 I [code](https://github.com/DeveloperInfra "Mark A. Wilson on GitHub") both for a living and for fun! You can find some of my work online.
 
-<p class="section-posts-link">Looking for Coder posts? See them on the <a href="/categories/#coder">Categories page</a>.</p>
+<p class="section-posts-link">Looking for Coder posts? See them on the <a href="/blog/?category=coder">Blogger page</a>.</p>
 
 {% include project-cards.html section="code" %}
 

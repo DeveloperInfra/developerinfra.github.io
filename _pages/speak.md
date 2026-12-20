@@ -13,7 +13,7 @@ header:
 
 Please click the session title link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
 
-<p class="section-posts-link">Looking for Speaker posts? See them on the <a href="/categories/#speaker">Categories page</a>.</p>
+<p class="section-posts-link">Looking for Speaker posts? See them on the <a href="/blog/?category=speaker">Blogger page</a>.</p>
 
 
 ## [Authentication in Angular](https://github.com/DeveloperInfra/Abstracts/tree/master/10-Authentication-in-Angular)

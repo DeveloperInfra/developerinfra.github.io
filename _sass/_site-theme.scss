@@ -334,3 +334,31 @@ $theme-toggle-width: 2.5rem;
   line-height: 1.5;
   a { color: inherit; }
 }
+
+/* Blogger page category filter (assets/js/blog-filter.js) */
+.blog-filter ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+.blog-filter li { margin: 0; }
+.page__content .blog-filter a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  padding: .35em .85em;
+  border: 1px solid $rule-color;
+  border-radius: 999px;
+  color: $heading-ink;
+  font-size: $type-size-6;
+  font-weight: 600;
+  text-decoration: none;
+  &:hover { border-color: $accent; color: $accent; }
+  &[aria-current] { background: $accent; border-color: $accent; color: $on-accent; }
+}
+.blog-filter__count { font-weight: 400; opacity: .75; }
+.blog-entry[hidden] { display: none; }
+.blog-pagination { float: none; margin-bottom: 1em; }

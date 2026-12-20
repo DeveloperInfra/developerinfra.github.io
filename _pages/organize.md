@@ -10,7 +10,7 @@ header:
 
 I value the Charlotte, NC, developer community. I help organize conferences, events, and user group meetups to give back to it for all it has given me.
 
-<p class="section-posts-link">Looking for Organizer posts? See them on the <a href="/categories/#organizer">Categories page</a>.</p>
+<p class="section-posts-link">Looking for Organizer posts? See them on the <a href="/blog/?category=organizer">Blogger page</a>.</p>
 
 {% include project-cards.html section="organize" %}
 
