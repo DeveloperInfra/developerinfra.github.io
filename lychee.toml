@@ -30,6 +30,8 @@ exclude = [
   '^https?://(www\.)?developerinfra\.com/',
   # Works in a browser, but its server breaks lychee's HTTP/2 requests
   '^https://camp\.nc/',
+  # Works in a browser, but resets automated connections from GitHub's servers
+  '^https://www\.dofactory\.com/',
   # Font preconnect hints and similar, not pages
   '^https://fonts\.(googleapis|gstatic)\.com',
 ]
