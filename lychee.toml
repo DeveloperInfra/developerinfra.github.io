@@ -32,6 +32,8 @@ exclude = [
   '^https://camp\.nc/',
   # Works in a browser, but resets automated connections from GitHub's servers
   '^https://www\.dofactory\.com/',
+  # The Abstracts site (www.developerinfra.com/Abstracts/) is built from its own repo, so it isn't in _site
+  '^file://.*/_site/Abstracts(/|$)',
   # Font preconnect hints and similar, not pages
   '^https://fonts\.(googleapis|gstatic)\.com',
 ]

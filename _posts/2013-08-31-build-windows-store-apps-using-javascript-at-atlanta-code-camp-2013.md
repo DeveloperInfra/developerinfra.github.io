@@ -12,4 +12,4 @@ tags:
   - "Tips and Tricks"
 ---
 
-Thanks to everyone who attended my presentation “[Build Windows Store Apps using JavaScript](https://github.com/DeveloperInfra/Abstracts/tree/master/05-Build-Windows-Store-Apps-using-JavaScript)” at the Atlanta Code Camp on Saturday, August 24, 2013. I really enjoyed sharing some of the things I’ve learned while building Windows Store apps. Please click the link to view the abstract as well as to find links to other downloads, resources, etc.
+Thanks to everyone who attended my presentation “[Build Windows Store Apps using JavaScript](/Abstracts/05-Build-Windows-Store-Apps-using-JavaScript/)” at the Atlanta Code Camp on Saturday, August 24, 2013. I really enjoyed sharing some of the things I’ve learned while building Windows Store apps. Please click the link to view the abstract as well as to find links to other downloads, resources, etc.

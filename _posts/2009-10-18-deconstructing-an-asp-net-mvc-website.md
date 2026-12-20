@@ -14,4 +14,4 @@ tags:
   - "VHD"
 ---
 
-Thanks to everyone who attended my presentation “[Deconstructing an ASP.NET MVC Website](https://github.com/DeveloperInfra/Abstracts/tree/master/02-Deconstructing-an-ASPNET-MVC-Website)” at the Carolina Code Camp on Saturday, October 10, 2009. I really enjoyed sharing some of the things I learned while building my first ASP.NET MVC website. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
+Thanks to everyone who attended my presentation “[Deconstructing an ASP.NET MVC Website](/Abstracts/02-Deconstructing-an-ASPNET-MVC-Website/)” at the Carolina Code Camp on Saturday, October 10, 2009. I really enjoyed sharing some of the things I learned while building my first ASP.NET MVC website. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.

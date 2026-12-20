@@ -14,6 +14,8 @@ header:
 
 [![GitHub](/assets/images/2015/01/github.png){: .align-right}](https://github.com/DeveloperInfra/Abstracts "Abstracts on GitHub")[Abstracts](https://github.com/DeveloperInfra/Abstracts "Abstracts on GitHub") is the GitHub repository where I keep the abstracts, slides, and resources for every talk I've given since 2000, along with session proposals I plan to submit.
 
+Browse it on this site at [developerinfra.com/Abstracts](/Abstracts/), or on [GitHub](https://github.com/DeveloperInfra/Abstracts).
+
 Each talk has its own folder with:
 
 - **The abstract** as it appeared in the event's schedule.

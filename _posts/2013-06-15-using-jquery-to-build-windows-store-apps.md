@@ -15,4 +15,4 @@ tags:
   - "Windows Store"
 ---
 
-Thanks to everyone who attended my presentation “[Using jQuery To Build Windows Store Apps](https://github.com/DeveloperInfra/Abstracts/tree/master/04-Using-jQuery-To-Build-Windows-Store-Apps)” at Charlotte ALT.NET on Tuesday, June 11, 2013 and at the Logical Advantage Lunch and Learn on Wednesday, June 12, 2013. I really enjoyed sharing some of the things I learned while building my first Windows Store app. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
+Thanks to everyone who attended my presentation “[Using jQuery To Build Windows Store Apps](/Abstracts/04-Using-jQuery-To-Build-Windows-Store-Apps/)” at Charlotte ALT.NET on Tuesday, June 11, 2013 and at the Logical Advantage Lunch and Learn on Wednesday, June 12, 2013. I really enjoyed sharing some of the things I learned while building my first Windows Store app. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.

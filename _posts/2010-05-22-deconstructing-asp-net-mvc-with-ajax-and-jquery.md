@@ -13,4 +13,4 @@ tags:
   - "Tips and Tricks"
 ---
 
-Thanks to everyone who attended my presentation “[Deconstructing ASP.NET MVC with AJAX and jQuery](https://github.com/DeveloperInfra/Abstracts/tree/master/03-Deconstructing-ASPNET-MVC-with-AJAX-and-jQuery)” at the Carolina Code Camp on Saturday, May 15, 2010. I really enjoyed sharing some of the things I’ve learned while building ASP.NET MVC websites. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
+Thanks to everyone who attended my presentation “[Deconstructing ASP.NET MVC with AJAX and jQuery](/Abstracts/03-Deconstructing-ASPNET-MVC-with-AJAX-and-jQuery/)” at the Carolina Code Camp on Saturday, May 15, 2010. I really enjoyed sharing some of the things I’ve learned while building ASP.NET MVC websites. Please click the link to view the abstract as well as to find links to other downloads, resources, recordings, etc.
