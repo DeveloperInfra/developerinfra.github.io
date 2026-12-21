@@ -28,6 +28,7 @@ exclude = [
   '^https?://(www\.)?instagram\.com/',
   # This site's own absolute address (canonical, feed, preview images): checked as local files
   '^https?://(www\.)?developerinfra\.com/',
+  '^https?://developerinfra\.github\.io/',
   # Works in a browser, but its server breaks lychee's HTTP/2 requests
   '^https://camp\.nc/',
   # Works in a browser, but resets automated connections from GitHub's servers
