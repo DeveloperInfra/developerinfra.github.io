@@ -1,5 +1,9 @@
 # Settings for the monthly link check (.github/workflows/link-check.yml).
-# Run it locally after a build:  lychee --config lychee.toml --root-dir "$PWD/_site" _site
+# The check also covers the Abstracts site, which is built from its own repo into _site/Abstracts.
+# Run it locally with both repos side by side, building the main site first (it clears _site):
+#   bundle exec jekyll build
+#   bundle exec jekyll build -s ../Abstracts -d _site/Abstracts
+#   lychee --config lychee.toml --root-dir "$PWD/_site" _site
 
 # Real browser user agent: several sites refuse unknown clients
 user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -32,11 +36,13 @@ exclude = [
   '^https://camp\.nc/',
   # Works in a browser, but resets automated connections from GitHub's servers
   '^https://www\.dofactory\.com/',
-  # The Abstracts site (www.developerinfra.com/Abstracts/) is built from its own repo, so it isn't in _site
-  '^file://.*/_site/Abstracts(/|$)',
+  # Work in a browser, but drop the checker's connections
+  '^https://www\.grc\.com/',
+  '^https://bitoftech\.net/',
   # Font preconnect hints and similar, not pages
   '^https://fonts\.(googleapis|gstatic)\.com',
 ]
 
-# Build artifacts that aren't pages
-exclude_path = ['_site/assets/js/lunr', '_site/redirects\.json']
+# Build artifacts that aren't pages, and the Abstracts site's raw Markdown copies (their
+# HTML versions are checked)
+exclude_path = ['_site/assets/js/lunr', '_site/redirects\.json', '_site/Abstracts/.*\.md$']

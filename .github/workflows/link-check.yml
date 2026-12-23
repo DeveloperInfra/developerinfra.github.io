@@ -1,4 +1,5 @@
-# Monthly link check: builds the site, checks every internal and external link with
+# Monthly link check: builds this site and the Abstracts site (its own repo, served at
+# /Abstracts/), checks every internal and external link with
 # lychee (settings in lychee.toml), and keeps one open issue listing broken links.
 # Run it any time from the Actions tab: Link check → Run workflow.
 name: Link check
@@ -25,6 +26,18 @@ jobs:
 
       - name: Build the site
         run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      # After the main build, which clears _site
+      - name: Get the Abstracts site
+        uses: actions/checkout@v7
+        with:
+          repository: DeveloperInfra/Abstracts
+          path: abstracts-src
+
+      - name: Build the Abstracts site
+        run: bundle exec jekyll build -s abstracts-src -d _site/Abstracts
         env:
           JEKYLL_ENV: production
 
