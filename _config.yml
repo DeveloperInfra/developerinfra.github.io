@@ -8,7 +8,7 @@ title_separator: "-"
 name: "Mark A. Wilson"
 description: "Mark A. Wilson — developer, community organizer and speaker in Charlotte, NC."
 # Change to your GitHub Pages address (or custom domain) before deploying.
-url: "https://developerinfra.github.io" # temporary: back to "https://www.developerinfra.com" with the CNAME file once DNSimple is fixed
+url: "https://www.developerinfra.com"
 baseurl: ""
 repository: "DeveloperInfra/developerinfra.github.io"
 # Default link-preview image (pages with their own header photo use that instead).

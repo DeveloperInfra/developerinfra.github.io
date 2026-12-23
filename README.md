@@ -58,11 +58,6 @@ Post body in Markdown.
 
 ## Custom domain
 
-**On hold:** DNSimple still answers with its old URL forwarder's address, which returns 404,
-so the site is temporarily back at `https://developerinfra.github.io/`, with no `CNAME` file
-and `url:` set to that address. To switch back once DNS is fixed: restore `CNAME`
-(`www.developerinfra.com`), set `url:` back, and set the custom domain in the repo's Pages settings.
-
 The site is served at `https://www.developerinfra.com/`. The `CNAME` file and `url:` in
 `_config.yml` name that address. DNS (at DNSimple): `www` is a CNAME to
 `developerinfra.github.io`, and the bare domain is an ALIAS to `developerinfra.github.io`, so
