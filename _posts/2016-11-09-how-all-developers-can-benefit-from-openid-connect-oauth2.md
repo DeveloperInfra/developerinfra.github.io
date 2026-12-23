@@ -11,4 +11,4 @@ tags:
   - "Logical Advantage"
 ---
 
-In case you missed it or would like to read it again, an interview about my upcoming Logical Advantage Charlotte Tech Talks presentation is now available. I hope you enjoy reading “How All Developers Can Benefit from OpenID Connect & OAuth2”!
+In case you missed it or would like to read it again, an interview about my upcoming Logical Advantage Charlotte Tech Talks presentation is now available. I hope you enjoy reading “How All Developers Can Benefit from OpenID Connect & OAuth2”! You can find the abstract, slides, and other resources on the [talk’s Abstracts page](/Abstracts/09-Authentication-Using-OpenID-Connect-and-OAuth2/).

@@ -16,6 +16,6 @@ tags:
   - "Web API"
 ---
 
-In case you missed it or would like to see it again, a recording of my presentation “[Authentication Using Tokens for AngularJS, OWIN, ASP.NET Web API & Identity](https://youtu.be/RiOqC8oOSl8?list=PL3tIxxFbTFIb93_xUncw2qwYgZUcBpX1C)” is now available. I hope you enjoy watching it!
+In case you missed it or would like to see it again, a recording of my presentation “[Authentication Using Tokens for AngularJS, OWIN, ASP.NET Web API & Identity](https://youtu.be/RiOqC8oOSl8?list=PL3tIxxFbTFIb93_xUncw2qwYgZUcBpX1C)” is now available. I hope you enjoy watching it! You can find the abstract, slides, and other resources on the [talk’s Abstracts page](/Abstracts/08-Authentication-Using-Tokens-for-AngularJS-OWIN-ASPNET-Web-API-and-Identity/).
 
 {% include video id="RiOqC8oOSl8" provider="youtube" %}
