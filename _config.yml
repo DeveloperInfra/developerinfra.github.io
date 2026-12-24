@@ -19,6 +19,13 @@ search: true
 breadcrumbs: false
 words_per_minute: 200
 
+# Visitor stats (_includes/analytics-providers/custom.html), counted on the live site only.
+# goatcounter is the account name: CODE in https://CODE.goatcounter.com. Empty means off.
+# The Abstracts repo has the same setting.
+analytics:
+  provider: "custom"
+  goatcounter: ""
+
 # Site author (sidebar profile)
 author:
   name: "Mark A. Wilson"
