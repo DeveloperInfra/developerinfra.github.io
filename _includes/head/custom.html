@@ -1,7 +1,11 @@
 <!-- Fonts are self-hosted (assets/fonts); preload the body font -->
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
-<!-- Favicon and home-screen icon made from the headshot -->
+{% if page.url == "/" %}<!-- Load the banner early; phones get the small copy (see .home .page__hero--overlay) -->
+<link rel="preload" href="{{ '/assets/images/2025/03/cropped-wdw-phone.jpg' | relative_url }}" as="image" media="(max-width: 600px)" fetchpriority="high">
+<link rel="preload" href="{{ '/assets/images/2025/03/cropped-wdw.jpg' | relative_url }}" as="image" media="(min-width: 600.02px)" fetchpriority="high">
+
+{% endif %}<!-- Favicon and home-screen icon made from the headshot -->
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
 <link rel="icon" type="image/png" href="{{ '/assets/images/icon-192.png' | relative_url }}" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">

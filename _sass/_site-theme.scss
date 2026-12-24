@@ -189,6 +189,8 @@ $theme-toggle-width: 2.5rem;
   height: clamp(200px, 34vw, 460px);
   padding: 0;
   background-position: center 40%;
+  /* !important: the theme sets the full-size banner inline. Preloaded in head/custom.html. */
+  @media (max-width: 600px) { background-image: url("/assets/images/2025/03/cropped-wdw-phone.jpg") !important; }
   .wrapper { padding: 0; }
   /* Keep the heading for screen readers and search engines, but don't draw it */
   .page__title {
