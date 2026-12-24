@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Mark A. Wilson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+What this license covers: the site's code (templates, styles, scripts, settings,
+and tools).
+
+What it doesn't cover: the writing and images, which are copyright 2009-2026
+Mark A. Wilson, all rights reserved, unless credited to someone else. That
+includes everything in _posts, the text in _pages, index.html, and blog, and
+assets/images.
+
+Third-party work keeps its own license:
+- Minimal Mistakes theme, including the files in _includes adapted from it:
+  MIT, copyright (c) 2013-2024 Michael Rose and contributors
+- Inter and Space Grotesk fonts in assets/fonts: SIL Open Font License 1.1
+- Icons in _includes/icons: Simple Icons (CC0 1.0) and Font Awesome Free
+  (CC BY 4.0)
+- Photos credited on their pages: the license named there

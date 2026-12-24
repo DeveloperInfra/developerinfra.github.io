@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Convert a WordPress.com site (public REST API) into Jekyll posts/pages.
 
+WARNING: this overwrites posts and pages in <site-root>. Don't run it on this repo again:
+they have been edited since the import.
+
 Usage: python tools/wp2jekyll.py <site-root> [wordpress-site]
 Needs: pip install markdownify beautifulsoup4
 """

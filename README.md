@@ -1,37 +1,32 @@
-# Mark A. Wilson — Jekyll site
+# developerinfra.com
 
-This site was migrated from `developerinfra.wordpress.com` and uses the
-[Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme on GitHub Pages.
+The source for **[www.developerinfra.com](https://www.developerinfra.com/)**, the site and blog
+of Mark A. Wilson, a Senior Software Engineer in Charlotte, NC. I've been blogging since 2009. In
+December 2026, I moved the site from WordPress.com to [Jekyll](https://jekyllrb.com/) and
+[GitHub Pages](https://pages.github.com/), and wrote about
+[how the move went](https://www.developerinfra.com/2026/12/23/moving-from-wordpress-to-github-pages/).
 
-- `_posts/`: the 123 posts, with WordPress categories and tags kept
-- `_pages/`: the 17 pages plus the archive pages (year, category, tag)
-- `assets/images/`: every image from `wp-content/uploads`, in the same folder layout
-- `tools/wp2jekyll.py`: the converter. Run it again to re-import the site.
-- `tools/post`: starts a draft and publishes it (see [Writing new posts](#writing-new-posts))
+## What's inside
 
-Every old URL keeps its path (`/2019/06/17/slug/`, `/organize/codestock/`, …).
-The feed has moved from `/feed/` to `/feed.xml`.
+- **Posts kept their WordPress.com paths,** so an old link works once the domain is changed.
+- **A category filter** on the [Blogger page](https://www.developerinfra.com/blog/), in plain
+  JavaScript. The filter and page number are in the URL, so views can be shared, and every post is
+  listed when JavaScript is off.
+- **Light and dark themes** that follow the visitor's system setting, with a switch in the header.
+- **A [monthly link check](.github/workflows/link-check.yml)** that opens an issue when a link
+  breaks here or on the [Abstracts](https://github.com/DeveloperInfra/Abstracts) site.
+- **Accessible, fast pages.** Lighthouse scored the home page 99 for speed and 100 for
+  accessibility, best practices, and SEO in December 2026.
+- **Private visitor stats** from [GoatCounter](https://www.goatcounter.com/), without cookies.
 
-## Deploy to GitHub Pages
+The theme is [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/), with its own
+colors, fonts, and a few replaced templates. I built the site with
+[Claude Code](https://claude.com/claude-code).
 
-1. Create a repository named **`DeveloperInfra.github.io`** on GitHub. This name serves the
-   site at `https://developerinfra.github.io/`. If you use a different repository name, set
-   `baseurl: "/<repo-name>"` in `_config.yml`.
-2. Push this folder:
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Migrate site from WordPress"
-   git remote add origin https://github.com/DeveloperInfra/DeveloperInfra.github.io.git
-   git push -u origin main
-   ```
-3. In the repository, go to **Settings → Pages → Build and deployment**. Choose
-   **Deploy from a branch**, then pick `main` and `/ (root)`. The site is live a minute or two later.
-4. Optional: to use a custom domain, add it under Settings → Pages and set `url:` in `_config.yml` to match.
+## Run it locally
 
-## Run locally
-
-The `github-pages` gem needs Ruby 3.x (it does not support Ruby 4 yet):
+You need Ruby 3.3, because the `github-pages` gem doesn't support Ruby 4 yet. On a Mac with
+[Homebrew](https://brew.sh/):
 
 ```bash
 brew install ruby@3.3
@@ -41,19 +36,18 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open http://localhost:4000.
+Then open <http://localhost:4000>. Links to `/Abstracts/` only work on the live site, because
+those pages are built from [their own repo](https://github.com/DeveloperInfra/Abstracts).
 
-## Writing new posts
+## Write a post
 
 ```bash
 tools/post new "My new post"
 ```
 
-This creates `_drafts/my-new-post.md` with the title, categories and tags to fill in. The file
-name becomes the post's address, so rename the file if you want a different one. Git ignores
-`_drafts`, so drafts stay on your computer and aren't backed up by GitHub.
-
-To see drafts in the local preview, run `bundle exec jekyll serve --drafts`.
+This creates `_drafts/my-new-post.md` with the title, categories, and tags to fill in. The file
+name becomes the post's address, so rename the file if you want a different one. To see drafts
+in the local preview, run `bundle exec jekyll serve --drafts`.
 
 ```bash
 tools/post publish my-new-post
@@ -63,9 +57,38 @@ This checks that nothing is left to fill in, adds the date and time, and moves t
 `_posts`. Commit and push to put it on the site. Without a name, `tools/post publish` lists
 your drafts.
 
-## Custom domain
+Git ignores `_drafts`, so drafts stay on your computer and aren't backed up by GitHub.
 
-The site is served at `https://www.developerinfra.com/`. The `CNAME` file and `url:` in
-`_config.yml` name that address. DNS (at DNSimple): `www` is a CNAME to
-`developerinfra.github.io`, and the bare domain is an ALIAS to `developerinfra.github.io`, so
-it redirects to `www`.
+## Change the site
+
+| To change | Edit |
+|---|---|
+| Site name, bio, web address, visitor stats | [`_config.yml`](_config.yml) |
+| Home page | [`index.html`](index.html) |
+| Coder, Organizer, and Speaker pages | [`_pages/`](_pages) |
+| Project cards on the Coder page | [`_data/code_projects.yml`](_data/code_projects.yml) |
+| Social links | [`_data/social.yml`](_data/social.yml) |
+| Colors, fonts, and layout | [`_sass/_site-theme.scss`](_sass/_site-theme.scss) and [`assets/css/`](assets/css) |
+| Sites the link check skips | [`lychee.toml`](lychee.toml) |
+
+- **Bio, social links, or visitor stats:** the Abstracts repo has its own copy of each, so update both.
+- **Post categories:** they're a fixed list in both [`blog/index.html`](blog/index.html) and
+  [`tools/post`](tools/post).
+- **Home page banner:** it has a second, smaller copy for phones, `cropped-wdw-phone.jpg`.
+
+## How it's published
+
+GitHub Pages rebuilds the site a minute or two after each push to `main`. The [`CNAME`](CNAME)
+file and `url` in `_config.yml` set the address. The DNS records are at
+[DNSimple](https://dnsimple.com/): `www` is a CNAME to `developerinfra.github.io`, and the bare
+domain is an ALIAS to the same place, which redirects to `www`.
+
+> **Warning:** Don't run [`tools/wp2jekyll.py`](tools/wp2jekyll.py) on this repo. It converted the
+> original WordPress.com site, and running it again would overwrite the fixes made to posts and pages since. It's
+> here for anyone making the same move.
+
+## License
+
+The code is available under the [MIT License](LICENSE). The posts, other writing, and images are
+© 2009–2026 Mark A. Wilson, all rights reserved, unless credited to someone else. The theme,
+fonts, and icons keep their own licenses, which are listed in the same file.
