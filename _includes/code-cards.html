@@ -1,0 +1,25 @@
+{%- comment -%}
+  The Coder page's project cards, from _data/code_projects.yml. Same look as
+  project-cards.html, but the cards link straight to each project instead of to a page here.
+{%- endcomment -%}
+<div class="feature__wrapper project-cards">
+  {%- for project in site.data.code_projects -%}
+  {%- assign main = project.links | first -%}
+  <div class="feature__item">
+    <div class="archive__item">
+      <a class="archive__item-teaser" href="{{ main.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ project.image | relative_url }}" alt="">
+      </a>
+      <div class="archive__item-body">
+        <h2 class="archive__item-title"><a href="{{ main.url | relative_url }}">{{ project.title }}</a></h2>
+        <div class="archive__item-excerpt"><p>{{ project.text }}</p></div>
+        <p class="project-cards__links">
+          {%- for link in project.links -%}
+          <a href="{{ link.url | relative_url }}" class="{% if forloop.first %}btn btn--primary{% else %}project-cards__more{% endif %}">{{ link.label }}<span class="visually-hidden">: {{ project.title }}</span></a>{{ " " }}
+          {%- endfor -%}
+        </p>
+      </div>
+    </div>
+  </div>
+  {%- endfor -%}
+</div>

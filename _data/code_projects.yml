@@ -1,0 +1,38 @@
+# Project cards on the Coder page, in order (_includes/code-cards.html).
+#   title, text, image: the card (images are in assets/images/code/)
+#   links: the first is the button (also used by the title and image); the rest are text links
+- title: "This website"
+  text: "My blog since 2009, moved from WordPress.com to Jekyll and GitHub Pages. It has a category filter, a light and dark theme, and a GitHub Actions workflow that checks every link each month."
+  image: "/assets/images/og-default.png"
+  links:
+    - label: "View the code"
+      url: "https://github.com/DeveloperInfra/developerinfra.github.io"
+    - label: "Read the story"
+      url: "/2026/12/23/moving-from-wordpress-to-github-pages/"
+
+- title: "Authentication in Angular"
+  text: "AngularJS and Angular 4 apps that sign in with OpenID Connect and OAuth 2.0. I added them to my fork of the IdentityServer3 samples for my 2016 and 2017 talks. IdentityServer3 has since been retired."
+  image: "/assets/images/code/authentication.svg"
+  links:
+    - label: "View the code"
+      url: "https://github.com/DeveloperInfra/IdentityServer3.Samples/tree/angular/source/JavaScript%20Walkthrough"
+    - label: "See the talk"
+      url: "/Abstracts/10-Authentication-in-Angular/"
+
+- title: "Abstracts"
+  text: "The abstracts, slides, and resources for the 11 talks I’ve given since 2000, kept in a GitHub repository and published as its own small site."
+  image: "/assets/images/code/abstracts.svg"
+  links:
+    - label: "Browse the talks"
+      url: "/Abstracts/"
+    - label: "View the code"
+      url: "https://github.com/DeveloperInfra/Abstracts"
+
+- title: "Enterprise Developers Guild app"
+  text: "From the archives: a Windows 8 app for the Guild’s events and news, written in HTML, CSS, and JavaScript in 2012 and 2013."
+  image: "/assets/images/code/guild-app.png"
+  links:
+    - label: "View the code"
+      url: "https://github.com/DeveloperInfra/DevelopersGuildApp"
+    - label: "About the Guild"
+      url: "/organize/enterprise-developers-guild/"
