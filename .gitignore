@@ -7,3 +7,5 @@ vendor/
 Gemfile.lock
 .DS_Store
 .claude/
+# Unfinished posts stay on this computer (tools/post)
+_drafts/

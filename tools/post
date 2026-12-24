@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Start a draft, or publish one.
+
+  tools/post new "My post title"     creates _drafts/my-post-title.md
+  tools/post publish my-post-title   dates it and moves it to _posts/
+  tools/post publish                 lists your drafts
+
+Git ignores _drafts, so drafts stay on this computer until they're published.
+Publishing only moves the file: commit and push to put it on the site.
+"""
+import json
+import re
+import sys
+import unicodedata
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+DRAFTS, POSTS = ROOT / "_drafts", ROOT / "_posts"
+CATEGORIES = ["Blogger", "Coder", "Organizer", "Speaker"]  # the Blogger page's filter
+TEMPLATE = """---
+title: {title}
+categories: # one or more of: {categories}
+  - "Blogger"
+tags:
+  - "TODO"
+---
+
+TODO: Write the post. The first paragraph is its summary in search results and link previews.
+"""
+
+
+def slugify(title):
+    title = re.sub(r"\bC#", "csharp", re.sub(r"['’]", "", title), flags=re.I)
+    text = unicodedata.normalize("NFKD", title)
+    return re.sub(r"[^a-z0-9]+", "-", text.encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+def new(title):
+    slug = slugify(title)
+    if not slug:
+        sys.exit("The title needs at least one letter or number.")
+    path = DRAFTS / f"{slug}.md"
+    if path.exists():
+        sys.exit(f"There's already a draft at {path.relative_to(ROOT)}.")
+    DRAFTS.mkdir(exist_ok=True)
+    path.write_text(
+        TEMPLATE.format(title=json.dumps(title, ensure_ascii=False), categories=", ".join(CATEGORIES)),
+        encoding="utf-8",
+    )
+    print(f"Created {path.relative_to(ROOT)}\nWhen it's ready: tools/post publish {slug}")
+
+
+def problems(text):
+    match = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S)
+    if not match:
+        return ["the block between the two --- lines at the top is missing"]
+    front, body = match.groups()
+    found = []
+    if not re.search(r"^title: *\S", front, re.M):
+        found.append("it has no title")
+    if re.search(r"^date:", front, re.M):
+        found.append("it already has a date; remove that line")
+    block = re.search(r"^categories:.*((?:\n +- .*)*)", front, re.M)
+    names = re.findall(r"- *[\"']?(.*?)[\"']? *$", block.group(1), re.M) if block else []
+    if not names or any(name not in CATEGORIES for name in names):
+        found.append("categories must be one or more of: " + ", ".join(CATEGORIES))
+    if re.search(r"- *[\"']?TODO", front):
+        found.append("the tags still say TODO")
+    if not body.strip() or re.search(r"^TODO", body, re.M):
+        found.append("the text is empty or still has a line starting with TODO")
+    return found
+
+
+def publish(name=None):
+    drafts = sorted(p.stem for p in DRAFTS.glob("*.md"))
+    slug = Path(name).stem if name else None
+    if slug not in drafts:
+        if slug:
+            print(f"There's no draft called {slug}.")
+        print("Drafts:\n  " + "\n  ".join(drafts) if drafts else "You have no drafts.")
+        sys.exit(1 if slug else 0)
+    source = DRAFTS / f"{slug}.md"
+    text = source.read_text(encoding="utf-8")
+    found = problems(text)
+    if found:
+        sys.exit(f"{source.relative_to(ROOT)} isn't ready:\n  - " + "\n  - ".join(found))
+    now = datetime.now(ZoneInfo("America/New_York"))  # the site's timezone
+    target = POSTS / f"{now:%Y-%m-%d}-{slug}.md"
+    if target.exists():
+        sys.exit(f"{target.relative_to(ROOT)} already exists.")
+    text = re.sub(r"^(title:.*)$", lambda m: f'{m[1]}\ndate: "{now:%Y-%m-%d %H:%M:%S}"', text, count=1, flags=re.M)
+    text = re.sub(r"^(categories:) *#.*$", r"\1", text, count=1, flags=re.M)
+    target.write_text(text, encoding="utf-8")
+    source.unlink()
+    print(f"Moved to {target.relative_to(ROOT)}\nCommit and push it, and it will be at:")
+    print(f"https://www.developerinfra.com/{now:%Y/%m/%d}/{slug}/")
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if len(args) == 2 and args[0] == "new":
+        new(args[1].strip())
+    elif args[:1] == ["publish"] and len(args) <= 2:
+        publish(*args[1:])
+    else:
+        sys.exit(__doc__.strip())

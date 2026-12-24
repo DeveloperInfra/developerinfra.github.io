@@ -7,6 +7,7 @@ This site was migrated from `developerinfra.wordpress.com` and uses the
 - `_pages/`: the 17 pages plus the archive pages (year, category, tag)
 - `assets/images/`: every image from `wp-content/uploads`, in the same folder layout
 - `tools/wp2jekyll.py`: the converter. Run it again to re-import the site.
+- `tools/post`: starts a draft and publishes it (see [Writing new posts](#writing-new-posts))
 
 Every old URL keeps its path (`/2019/06/17/slug/`, `/organize/codestock/`, …).
 The feed has moved from `/feed/` to `/feed.xml`.
@@ -44,17 +45,23 @@ Then open http://localhost:4000.
 
 ## Writing new posts
 
-Add `_posts/YYYY-MM-DD-title.md`:
-
-```markdown
----
-title: "My new post"
-categories: [Blogger]
-tags: [Jekyll]
----
-
-Post body in Markdown.
+```bash
+tools/post new "My new post"
 ```
+
+This creates `_drafts/my-new-post.md` with the title, categories and tags to fill in. The file
+name becomes the post's address, so rename the file if you want a different one. Git ignores
+`_drafts`, so drafts stay on your computer and aren't backed up by GitHub.
+
+To see drafts in the local preview, run `bundle exec jekyll serve --drafts`.
+
+```bash
+tools/post publish my-new-post
+```
+
+This checks that nothing is left to fill in, adds the date and time, and moves the file to
+`_posts`. Commit and push to put it on the site. Without a name, `tools/post publish` lists
+your drafts.
 
 ## Custom domain
 
