@@ -129,10 +129,11 @@ h1, h2, h3, h4, h5, h6, .page__title, .archive__item-title { font-family: $heade
 }
 
 /* ---------- Sidebar and footer ---------- */
-.author__name { color: $heading-ink; font-family: $header-font-family; }
+.author__name { color: $heading-ink; font-family: $header-font-family; font-weight: 700; letter-spacing: -.01em; }
 .page__footer {
   color: $footer-ink;
   a, .page__footer-follow a { color: #fff; }
+  .page__footer-copyright a { text-decoration: underline; text-underline-offset: 2px; }
   footer { margin-top: 2em; }
 }
 
@@ -362,6 +363,6 @@ $theme-toggle-width: 2.5rem;
   &:hover { border-color: $accent; color: $accent; }
   &[aria-current] { background: $accent; border-color: $accent; color: $on-accent; }
 }
-.blog-filter__count { font-weight: 400; opacity: .75; }
+.blog-filter__count { font-weight: 400; }
 .blog-entry[hidden] { display: none; }
 .blog-pagination { float: none; margin-bottom: 1em; }
