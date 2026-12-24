@@ -24,7 +24,7 @@ words_per_minute: 200
 # The Abstracts repo has the same setting.
 analytics:
   provider: "custom"
-  goatcounter: ""
+  goatcounter: "developerinfra"
 
 # Site author (sidebar profile)
 author:
