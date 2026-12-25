@@ -1,0 +1,11 @@
+# Keeps the actions used by the monthly link check up to date.
+# Ruby gems are left out on purpose: GitHub Pages builds the site with its own versions.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]
