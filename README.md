@@ -1,5 +1,8 @@
 # developerinfra.com
 
+[![Link check](https://github.com/DeveloperInfra/developerinfra.github.io/actions/workflows/link-check.yml/badge.svg)](https://github.com/DeveloperInfra/developerinfra.github.io/actions/workflows/link-check.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.developerinfra.com%2F)](https://www.developerinfra.com/)
+
 The source for **[www.developerinfra.com](https://www.developerinfra.com/)**, the site and blog
 of Mark A. Wilson, a Senior Software Engineer in Charlotte, NC. I've been blogging since 2009. In
 December 2026, I moved the site from WordPress.com to [Jekyll](https://jekyllrb.com/) and
