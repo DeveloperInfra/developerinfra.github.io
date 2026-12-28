@@ -42,18 +42,33 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # The cache keeps the links that worked, so the second check only retests the rest.
       - name: Check links
-        id: lychee
+        id: first
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config lychee.toml --root-dir ${{ github.workspace }}/_site --no-progress _site
+          args: --config lychee.toml --cache --cache-exclude-status 400..403,404..429,430..600 --root-dir ${{ github.workspace }}/_site --no-progress _site
+          output: link-check-report.md
+          fail: false
+
+      # Some sites, such as the Internet Archive, have short outages
+      - name: Wait before checking failed links again
+        if: steps.first.outputs.exit_code != '0'
+        run: sleep 600
+
+      - name: Check failed links again
+        id: second
+        if: steps.first.outputs.exit_code != '0'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --cache --cache-exclude-status 400..403,404..429,430..600 --root-dir ${{ github.workspace }}/_site --no-progress _site
           output: link-check-report.md
           fail: false
 
       - name: Open or update the broken-links issue
         env:
           GH_TOKEN: ${{ github.token }}
-          EXIT: ${{ steps.lychee.outputs.exit_code }}
+          EXIT: ${{ steps.second.outputs.exit_code || steps.first.outputs.exit_code }}
         run: |
           gh label create link-check --color B60205 --description "Broken links found by the monthly check" 2>/dev/null || true
           issue=$(gh issue list --label link-check --state open --json number --jq '.[0].number')
@@ -81,7 +96,7 @@ jobs:
 
       # Turns the README badges red until a later check finds no broken links.
       - name: Fail if links are broken
-        if: steps.lychee.outputs.exit_code != '0'
+        if: (steps.second.outputs.exit_code || steps.first.outputs.exit_code) != '0'
         run: |
           echo "Broken links found. See the open issue for the list."
           exit 1
