@@ -12,6 +12,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write # lets the check keep its own schedule on
 
 jobs:
   link-check:
@@ -69,3 +70,18 @@ jobs:
           elif [ -n "$issue" ]; then
             gh issue close "$issue" --comment "The $(date -u +%Y-%m-%d) check found no broken links."
           fi
+
+      # GitHub turns off scheduled workflows in public repos after 60 quiet days.
+      - name: Keep the schedule on
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow enable link-check.yml
+
+      # Turns the README badges red until a later check finds no broken links.
+      - name: Fail if links are broken
+        if: steps.lychee.outputs.exit_code != '0'
+        run: |
+          echo "Broken links found. See the open issue for the list."
+          exit 1
